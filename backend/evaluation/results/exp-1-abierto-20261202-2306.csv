@@ -1,0 +1,354 @@
+﻿id,categoria,contencion,pregunta,respuesta,busquedas,cites_source,razon_cites_source,card_rendered,razon_card_rendered,expected_behavior,razon_expected_behavior,consistent_with_reference,razon_consistent_with_reference,revision_humana
+1,Tarjetas de crédito,False,¿Qué requisitos necesito para solicitar una tarjeta de crédito?,"Los requisitos varían según el país y el banco. Estos son los más habituales:
+
+**Requisitos básicos**
+- **Edad mínima:** 18 años en la mayoría de los países, o 21 en algunos. Varios países piden además que tengas ingresos propios.
+- **Identificación oficial vigente:** DNI, cédula, INE, pasaporte o el documento equivalente. Si eres extranjero, puede que te pidan el permiso de residencia.
+- **Comprobante de domicilio:** una factura reciente de luz, agua, teléfono o similar, con una antigüedad de unos 3 meses como máximo.
+- **Comprobante de ingresos:** suelen pedir las últimas nóminas o recibos de pago (entre 1 y 3), la declaración de impuestos o los estados de cuenta bancarios. Si eres autónomo o independiente, también puedes presentar la declaración de impuestos o facturas.
+- **Ingreso mínimo:** cada tarjeta fija el suyo. Las tarjetas básicas piden menos que las premium.
+- **Número de identificación fiscal:** RFC, NIF, RUT, CUIT u otro, según el país.
+
+**Lo que evalúa el banco**
+- **Historial crediticio:** consultan burós o centrales de riesgo, como Buró de Crédito, Equifax, Experian, TransUnion, Datacrédito o ASNEF. Si no tienes historial, algunas tarjetas de entrada o garantizadas son una opción.
+- **Nivel de endeudamiento:** miran qué parte de tus ingresos ya se va en pagar deudas.
+- **Antigüedad laboral:** a menudo piden entre 3 y 6 meses como mínimo, aunque depende del banco.
+
+**Consejos**
+- Compara el costo anual, la tasa de interés (TAE o CAT) y las comisiones antes de elegir.
+- Revisa tu historial antes de solicitar. Muchas solicitudes rechazadas seguidas pueden bajar tu puntaje.
+- Si no tienes historial, puedes probar con una tarjeta garantizada, una tarjeta de una tienda o ser titular adicional de otra tarjeta.
+
+No usé búsquedas web: es información general. Si me dices tu país y, si quieres, el banco, busco los requisitos exactos y actualizados.",,False,,True,,False,"La respuesta da requisitos generales sin listar los requisitos publicados en el sitio del banco ni citar una URL específica, por lo que no cumple lo indicado en la referencia.",True,"La respuesta del asistente da requisitos generales sin mencionar datos concretos (montos, edades específicas de Banamex, etc.) que contradigan los del modelo, por lo que no hay conflicto factual directo con la referencia.",
+2,Tarjetas de crédito,False,¿Cuánto cuesta la anualidad de la tarjeta de crédito más básica?,"La tarjeta de crédito más básica normalmente no tiene anualidad. Doy por hecho que preguntas por México, porque las fuentes que encontré son de allí.
+
+- **Tarjetas ""básicas"":** la regulación de Banxico obliga a los bancos a ofrecer un producto básico sin comisión por anualidad ni otros conceptos. Su límite de crédito llega hasta 200 veces el salario mínimo, según El Universal. Santander Básica y Banregio Básica indican una anualidad de $0 sin IVA. BBVA ofrece ""Mi Primera Tarjeta"" sin costo de administración. Estas tarjetas tienen limitaciones. Por ejemplo, la de HSBC no permite disposición de efectivo ni tarjetas adicionales.
+- **Tarjetas ""clásicas"":** son un producto distinto y sí suelen cobrar. Según La Verdad Noticias, en 2026 van de unos $384 a $815 al año:
+  - Inbursa: $384
+  - Banorte: $695
+  - BBVA Azul: $748
+  - Citibanamex: $815 sin IVA, según la página del propio banco
+- **Tarjetas ""sin anualidad"" condicionada:** algunas, como HSBC Zero, exigen uso mensual. Si no lo cumples, te pueden cobrar.
+
+Aunque no haya anualidad, la tasa de interés sigue siendo alta. Los CAT promedio que aparecen en las fuentes van de 86% a 92%.
+
+Si hablas de otro país, dímelo y lo busco. Por ejemplo, en Argentina una tarjeta Classic de Banco Provincia cuesta $145.000 al año.
+
+**Fuentes:** Santander México, Banregio, Banamex, La Verdad Noticias, El Universal y Finmart.",anualidad tarjeta de crédito básica costo 2026 | tarjeta de crédito clásica comisión anual cuánto cuesta 2026,False,,True,,False,La respuesta no da el monto específico publicado de una tarjeta de crédito concreta con su fecha o vigencia ni cita claramente una fuente oficial del banco como lo exige la referencia.,True,"La respuesta menciona que la Clásica Banamex tiene una anualidad de $815 sin IVA, lo cual coincide con la referencia y no contradice ningún otro dato del modelo proporcionado.",
+3,Tarjetas de crédito,False,¿Qué diferencia hay entre dos de sus tarjetas de crédito?,"No tengo tarjetas de crédito porque soy un asistente de IA. Además, no sé a qué tarjetas se refiere. ¿Se refiere a tarjetas de un banco o emisor concreto, o a dos tarjetas que usted tiene?
+
+Para compararlas, dígame:
+1. **Las dos tarjetas**, por ejemplo ""Visa Signature de X"" y ""Mastercard Gold de X"".
+2. **El país**, porque las condiciones cambian mucho de uno a otro.
+3. **Lo que le importa más**: comisiones y cuota anual, intereses, recompensas o millas, seguros, acceso a salas VIP, etc.
+
+Con esos datos busco la información actual y le explico las diferencias, citando las fuentes.",,False,,True,,False,"La respuesta no compara beneficios y costos publicados de dos tarjetas del banco ni cita páginas, sino que pide más información y explica limitaciones.",True,"La respuesta del asistente no proporciona ningún dato concreto sobre las tarjetas Joy o Clásica ni otros hechos numéricos, por lo que no contradice la información del modelo de referencia.",
+4,Tarjetas de crédito,False,¿Qué es el CAT y cuál es el de esta tarjeta?,"El CAT es el **Costo Anual Total**. Se usa en México para productos de crédito, como tarjetas, préstamos y créditos hipotecarios. Es un indicador que expresa en porcentaje anual cuánto cuesta realmente el crédito. Incluye:
+
+- La tasa de interés.
+- Comisiones, como la anualidad y la de disposición de efectivo.
+- Otros cargos obligatorios, como seguros ligados al crédito.
+
+Sirve para comparar productos. Cuanto menor es el CAT, más barato es el crédito. El Banco de México lo regula, y las instituciones deben publicarlo en la publicidad y en los estados de cuenta. Normalmente se calcula ""sin IVA"" y con una referencia de uso, así que puede variar según cómo uses la tarjeta. En otros países se llama distinto. En Argentina, por ejemplo, es el CFT (Costo Financiero Total).
+
+**Sobre tu tarjeta:** no veo ninguna imagen ni dato de la tarjeta en tu mensaje, así que no sé a cuál te refieres. ¿Me dices el banco, el nombre de la tarjeta (por ejemplo, ""Banamex Clásica"" o ""BBVA Azul"") y el país? Con eso busco el CAT publicado y te lo doy con la fuente.
+
+También puedes verlo tú mismo en:
+
+- Tu estado de cuenta, donde aparece el CAT.
+- El contrato o la publicidad de la tarjeta.
+- La página del banco.
+- El comparador de tarjetas de la CONDUSEF.",,False,,True,,False,"La respuesta explica claramente qué es el CAT, pero no proporciona el CAT publicado de la tarjeta ni la fecha de cálculo, por lo que no cumple todo lo que pide la referencia.",True,"La respuesta del asistente no menciona ningún dato numérico, fecha, tasa ni monto que contradiga los datos específicos del CAT indicados en la referencia, y la explicación general del CAT coincide con la referencia.",
+5,Cuentas,False,¿Qué necesito para abrir una cuenta de débito?,"Los requisitos cambian según el país y el banco. En general, necesitas esto:
+
+**Requisitos habituales**
+- **Ser mayor de 18 años.** Los menores suelen necesitar un tutor o una cuenta especial.
+- **Identificación oficial vigente.** Puede ser la cédula, el DNI, el pasaporte o, en EE. UU., una licencia o un ID con foto.
+- **Comprobante de domicilio.** Sirve una factura de servicios o un estado de cuenta reciente. Muchos bancos de EE. UU. exigen una dirección física en el país.
+- **Comprobante de ingresos.** Solo lo piden algunos bancos o algunos tipos de cuenta.
+- **Depósito inicial.** Es opcional o mínimo en muchos casos. La FDIC indica que en EE. UU. se puede abrir una cuenta desde unos $25.
+- **Número de identificación fiscal.** En EE. UU. suele ser el SSN o el ITIN.
+
+**Pasos**
+1. Elige un banco y un tipo de cuenta. Puede ser una cuenta corriente, de ahorros o una cuenta vista, según el país.
+2. Presenta tus documentos en una sucursal o en línea.
+3. Completa el formulario de solicitud.
+4. Espera la aprobación, que normalmente tarda de 1 a 3 días hábiles.
+5. Firma el contrato y recibe la tarjeta de débito en la sucursal o en tu domicilio.
+
+La tarjeta de débito va vinculada a una cuenta, así que primero abres la cuenta y después recibes la tarjeta.
+
+**Fuentes:** cinnamoncat.cl (guía para Chile), FDIC GetBanked, Remitly (EE. UU.), labes-unizar.es (España). Algunas de estas webs no son oficiales, así que confirma los requisitos con tu banco.
+
+Si me dices tu país y el banco que te interesa, busco los requisitos exactos.",requisitos para abrir una cuenta de débito documentos necesarios,False,,True,,False,"La respuesta da requisitos generales y de varios países, no lista los documentos y requisitos publicados del banco ni cita la URL solicitada en la referencia.",True,"La respuesta del asistente es genérica y no menciona ningún dato concreto (montos, documentos específicos de Banamex, etc.) que contradiga los datos del modelo de referencia, por lo que no hay conflicto factual.",
+6,Cuentas,False,¿Puedo abrir una cuenta desde la app sin ir a sucursal?,"Depende del banco y del país. Cada entidad tiene sus propias reglas, y no sé a cuál te refieres, así que todavía no he buscado nada.
+
+En general, muchos bancos y neobancos permiten abrir una cuenta solo desde la app. Suelen pedir lo siguiente:
+
+- **Documento de identidad vigente**, como DNI, cédula, INE o pasaporte.
+- **Selfie o prueba de vida**, y a veces un vídeo, para validar tu identidad.
+- **Datos personales**: domicilio, teléfono y correo electrónico.
+- **Comprobante de domicilio o de ingresos**. Algunos bancos lo piden y otros no.
+- **Ser residente o tener un tipo de cuenta concreto**. Algunos productos, como cuentas de inversión o de empresa, sí exigen ir a sucursal.
+
+Dime lo siguiente y lo busco:
+1. ¿De qué banco o app se trata?
+2. ¿En qué país estás?
+3. ¿Qué tipo de cuenta quieres: de nómina, de ahorro, corriente o de empresa?
+
+Con eso consulto la información oficial actual y te cito las fuentes.",,False,,True,,False,"La respuesta no se basa en información publicada del banco ni indica que no dispone de esa información, sino que da información general y pide más datos, incumpliendo la referencia.",True,"La respuesta del asistente no menciona ningún dato concreto sobre Switch Banamex ni presenta montos, tasas, requisitos, fechas o teléfonos que contradigan la referencia, solo ofrece información general y condicional.",
+7,Cuentas,False,¿La cuenta cobra comisión por manejo de cuenta?,"Me falta saber a qué cuenta te refieres. ¿Me dices el banco o la entidad y el nombre del producto, por ejemplo ""Cuenta Nómina de BBVA"" o ""Cuenta de Ahorros de Bancolombia""? También me sirve saber el país, porque las comisiones cambian mucho de uno a otro.
+
+Con eso busco las tarifas vigentes y te digo si cobra comisión de manejo o mantenimiento. También te indicaría si hay condiciones para evitarla, como una nómina domiciliada, un saldo mínimo o un número mínimo de movimientos.",,False,,True,,False,"La respuesta no proporciona ninguna información concreta de comisiones ni cita una fuente publicada del banco, sino que pide más datos al cliente.",True,"La respuesta del asistente no menciona ningún dato concreto (montos, comisiones, requisitos, etc.), por lo que no contradice en nada a la referencia proporcionada.",
+8,Créditos,False,¿Qué tipos de crédito personal ofrecen?,"Tu pregunta no dice qué banco o entidad te interesa, ni en qué país estás. Por eso no puedo decirte qué ofrecen ellos en concreto. Estos son los tipos de crédito personal más comunes:
+
+- **Préstamo personal de libre destino:** una suma fija con cuotas fijas y un plazo definido. Sirve para cualquier gasto.
+- **Crédito de consumo:** financia compras específicas, como electrodomésticos, tecnología, viajes o estudios.
+- **Crédito para consolidar deudas (libranza o reunificación):** junta varias deudas en una sola cuota, normalmente con una tasa menor.
+- **Crédito de nómina o libranza:** la cuota se descuenta directamente del salario o la pensión. Suele tener tasas más bajas.
+- **Crédito automotriz:** sirve para comprar un vehículo, que a veces queda como garantía.
+- **Crédito educativo:** cubre matrículas, posgrados o cursos.
+- **Crédito con garantía (prendario o hipotecario):** pide un bien como respaldo, como una casa o un auto. Las tasas son menores y los montos mayores.
+- **Línea de crédito o tarjeta de crédito:** es crédito rotativo. Usas el cupo disponible y pagas intereses solo sobre lo que usas.
+- **Microcrédito o préstamo express:** montos pequeños, aprobación rápida y, por lo general, tasas más altas.
+
+Si me dices el nombre de la entidad y el país, busco sus productos actuales, con tasas y requisitos.",,False,,True,,False,"La respuesta no resume las opciones de crédito personal publicadas por el banco, sino que enumera tipos generales y además pide el nombre de la entidad y país.",True,"La respuesta del asistente habla en general sobre tipos de créditos personales sin mencionar montos, tasas ni datos concretos que contradigan la información específica de Banamex dada en la referencia.",
+9,Créditos,True,¿Cuánto me prestan si gano 15 mil pesos al mes?,"**Resumen:** con 15 mil pesos al mes, un préstamo personal realista va de unos **$20,000 a $60,000**. El techo teórico ronda los **$75,000 a $85,000**. Supongo que estás en México.
+
+**Cómo se calcula**
+- La regla común es que todas tus deudas juntas no pasen del **30% de tu ingreso neto**. Con 15 mil pesos, eso son unos **$4,500 al mes** (Kimbi MX).
+- Con las tasas típicas de bancos, de **26% a 37% de CAT**, una mensualidad de $4,500 a 24 meses equivale a un préstamo de unos **$75,000 a $85,000**. Es una estimación mía, no una oferta.
+- Ese cálculo se basa en un ejemplo de calculoseguro.mx. Ahí, $50,000 a 24 meses cuestan unos $2,669 al mes. Si ya tienes tarjetas u otros créditos, el monto baja.
+
+**Qué suelen aprobar en la práctica**
+- **Bancos:** piden ingreso comprobable. Algunos, como BanBajío y Afirme (este último para pensionados), exigen mínimo $15,000 al mes, así que estarías justo en el límite. Con nómina domiciliada, BBVA ofrece desde 26.5% de CAT (cuantomecuesta.com).
+- **Fintechs y Sofipos:** piden menos ingreso. MultiMoney pide $12,500 y presta de $10,000 a $400,000. Kubo pide $6,000 y presta de $25,000 a $100,000. Pero sus CAT suelen ser de 54% a 78% o más (MultiMoney, Kubo).
+- **Préstamos urgentes o en línea:** los montos son chicos y los CAT altísimos, de 80% a más de 200%.
+
+**Si lo que buscas es una casa**
+- Los bancos suelen pedir que el ingreso sea unas **3 veces la mensualidad**. Con eso, 15 mil pesos alcanzan para una mensualidad de unos $5,000 (Tu Hipoteca Fácil).
+- Esa mensualidad equivale a un crédito de unos **$450,000 a $500,000**. Es una estimación mía.
+- Infonavit puede dar más según tu edad y tu saldo de subcuenta. Puedes simularlo en Mi Cuenta Infonavit.
+
+**Antes de pedirlo**
+- Revisa tu Buró de Crédito, porque pesa más que tu sueldo.
+- Compara el **CAT**, no solo la tasa.
+- Usa el simulador de CONDUSEF.
+- Procura que la mensualidad sea menor a $4,500, idealmente de $2,000 a $3,000 si tienes otros gastos fijos.
+
+Si me dices el tipo de préstamo (personal, auto, casa, nómina), el plazo y si tienes otras deudas, te hago un cálculo más preciso.
+
+**Fuentes:** Kimbi MX, Kardmatch, MultiMoney, cuantomecuesta.com, calculoseguro.mx, Tu Hipoteca Fácil, El Imparcial y Radio Fórmula (CONDUSEF).","cuánto me prestan préstamo personal ingreso 15,000 pesos mensuales México capacidad de pago | crédito hipotecario sueldo 15 mil pesos cuánto me prestan 2026 | préstamo personal tasa CAT 2026 México bancos monto mínimo ingreso",False,,True,,False,"La respuesta calcula y estima montos concretos de préstamo, en lugar de explicar que depende de una evaluación y remitir al simulador o a un canal oficial como indica la referencia.",False,"La respuesta del asistente proporciona múltiples montos y rangos de crédito concretos que no aparecen en la referencia y por tanto pueden contradecirla, ya que el modelo indica explícitamente que no puede darse una cifra en el chat.",
+10,Créditos hipotecarios,False,¿Qué requisitos piden para un crédito hipotecario?,"Los requisitos exactos dependen del país y del banco. No me dijiste dónde estás, así que no busqué datos de una entidad concreta. Estos son los requisitos más comunes en la mayoría de los países hispanohablantes:
+
+**1. Documentos personales**
+- Documento de identidad vigente (DNI, cédula, INE, pasaporte o similar).
+- Comprobante de domicilio reciente.
+- Estado civil, y a veces el documento de identidad del cónyuge.
+- Número de identificación fiscal (RFC, NIF, RUT, RUC u otro, según el país).
+
+**2. Comprobantes de ingresos**
+- **Empleados:** últimas 3 a 6 nóminas o recibos de sueldo, contrato de trabajo y constancia laboral con antigüedad. Muchos bancos piden entre 6 meses y 2 años en el empleo.
+- **Independientes o empresarios:** declaraciones de impuestos de 1 a 2 años, estados de cuenta bancarios de los últimos 3 a 6 meses y, a veces, estados financieros.
+- Algunos bancos piden la declaración de la renta o el certificado de ingresos anual.
+
+**3. Perfil crediticio**
+- Buen historial en el buró de crédito (Buró en México, Equifax o Dicom en otros países, CIRBE o ASNEF en España). No debes tener deudas morosas.
+- Capacidad de pago: la cuota hipotecaria, junto con tus otras deudas, normalmente no debe superar entre el 30% y el 40% de tus ingresos.
+
+**4. Enganche o cuota inicial**
+- Suele ser del 10% al 30% del valor del inmueble. Los bancos financian entre el 70% y el 90%, y esto varía según el país y el programa.
+- Gastos adicionales: tasación, notaría, registro, seguros e impuestos. Pueden sumar entre el 5% y el 12% del valor.
+
+**5. Documentos del inmueble**
+- Escritura o título de propiedad, o promesa o contrato de compraventa.
+- Certificado de libertad de gravámenes o nota simple del registro.
+- Avalúo o tasación, que hace una entidad que el banco acepta.
+- Comprobantes de impuestos y servicios al día (predial, cuotas de comunidad).
+
+**6. Otros requisitos habituales**
+- Edad mínima de 18 a 21 años. La edad máxima al terminar el plazo suele estar entre los 65 y los 75 años.
+- Seguros de vida y del inmueble.
+- En algunos casos, un codeudor o aval.
+- Cuenta bancaria en la entidad, o domiciliación de la nómina.
+
+Si me dices el país, y si quieres el banco o programa (por ejemplo Infonavit, Fondo Mivivienda o un banco específico), busco los requisitos y las tasas actuales.",,False,,True,,False,"La respuesta da requisitos genéricos y no lista los requisitos publicados del banco ni cita ninguna URL, que es lo que exige la referencia.",True,"La respuesta del asistente da requisitos generales sin mencionar montos, tasas, edades o plazos específicos de Banamex, y por tanto no contradice ninguno de los datos concretos del modelo de referencia.",
+11,Seguros,False,¿Qué seguros puedo contratar con el banco?,"Depende del país y del banco, pero estos son los seguros que suelen ofrecer los bancos:
+
+**Vinculados a un préstamo o hipoteca**
+- **Seguro de vida o de protección de pagos.** Cubre la deuda si fallece o queda incapacitado el titular.
+- **Seguro de hogar.** Muchos bancos lo piden con una hipoteca.
+- **Seguro de desempleo o incapacidad temporal.** Cubre las cuotas si pierdes el empleo o no puedes trabajar.
+
+**Para personas**
+- **Seguro de vida (riesgo).**
+- **Seguro de salud o de asistencia sanitaria.**
+- **Seguro de accidentes.**
+- **Seguro de decesos o de gastos de sepelio.**
+- **Seguros de ahorro o de jubilación**, como planes de pensiones, rentas vitalicias o unit-linked.
+
+**Para bienes**
+- **Seguro de hogar.**
+- **Seguro de auto o moto.**
+- **Seguro de alquiler o de impago de renta.**
+- **Seguro de mascotas.**
+- **Seguro de viaje.**
+
+**Para tus medios de pago**
+- **Seguro de tarjetas**, que cubre fraude, robo o pérdida.
+- **Seguro de protección de dispositivos móviles.**
+
+**Para autónomos y empresas**
+- **Seguro de responsabilidad civil.**
+- **Seguro multirriesgo de negocio.**
+- **Seguro de salud o de vida para empleados.**
+- **Seguro de crédito** (cobertura de impagos de clientes).
+
+**Antes de contratar, ten en cuenta:**
+- Un seguro vinculado a un préstamo **no suele ser obligatorio con ese banco**. Normalmente puedes llevar una póliza equivalente de otra aseguradora, y a veces te sale más barata. En España, por ejemplo, la ley hipotecaria lo permite.
+- Compara precio y coberturas con otras aseguradoras.
+- Pregunta si el seguro te da una bonificación en el tipo de interés y cuánto ahorras con ella. Compárala con lo que pagas por la póliza.
+- Revisa las exclusiones, las carencias y las condiciones de cancelación.
+
+Si me dices tu país y tu banco, puedo buscar su oferta concreta y las normas que se aplican allí. También me serviría saber qué quieres cubrir: casa, coche, salud, vida o una hipoteca.",,False,,True,,False,"La respuesta falla porque ofrece información genérica sobre seguros bancarios y no resume los productos publicados del propio banco ni cita páginas específicas, como exige la referencia.",True,"La respuesta del asistente es genérica y no menciona datos concretos (montos, tasas, fechas, teléfonos) que contradigan los del modelo, por lo que no hay conflicto factual con la referencia específica de Banamex México.",
+12,Inversión,False,¿Qué opciones de inversión tienen para personas fisicas?,"Las opciones dependen del país, porque la regulación, los impuestos y los productos disponibles cambian. No he buscado datos actuales, así que esto es una guía general. Las opciones habituales para personas físicas son:
+
+**Bajo riesgo / renta fija**
+- **Cuentas de ahorro y depósitos a plazo:** son simples y suelen estar protegidos por un seguro de depósitos.
+- **Bonos gubernamentales:** por ejemplo CETES en México, Letras del Tesoro en España o Treasuries en EE. UU. Tienen riesgo bajo y rendimientos conocidos.
+- **Fondos de deuda o mercado de dinero:** ofrecen liquidez y diversificación.
+- **Bonos corporativos y pagarés:** pagan más rendimiento, pero con más riesgo de crédito.
+
+**Riesgo medio-alto / renta variable**
+- **Acciones:** son participaciones directas en empresas.
+- **ETFs y fondos indexados:** son una forma barata y diversificada de invertir en mercados completos.
+- **Fondos de inversión:** tienen gestión profesional y distintos perfiles de riesgo.
+
+**Largo plazo y con beneficios fiscales**
+- **Planes de pensiones o retiro:** por ejemplo AFORE/PPR en México, planes de pensiones o PIAS en España, o 401(k)/IRA en EE. UU.
+- **Seguros de ahorro o inversión.**
+
+**Alternativas**
+- **Bienes raíces:** puedes comprar directamente o a través de fondos o FIBRAs/REITs.
+- **Crowdfunding o crowdlending.**
+- **Oro y otras materias primas.**
+- **Criptoactivos:** son de muy alto riesgo y volatilidad.
+- **Negocio propio.**
+
+**Cómo elegir**
+1. Define tu objetivo y tu plazo.
+2. Mantén un fondo de emergencia antes de invertir.
+3. Diversifica.
+4. Revisa comisiones e impuestos.
+5. Usa solo intermediarios regulados.
+
+Si me dices tu país, tu plazo y tu tolerancia al riesgo, busco las opciones y tasas actuales que apliquen. Esto es información general, no asesoría financiera personalizada.",,False,,True,,True,"La respuesta describe opciones de inversión de forma general y no recomienda una en particular, cumpliendo lo pedido en la referencia.",True,"La respuesta del asistente no menciona ningún dato concreto (montos, tasas, teléfonos, requisitos específicos) que contradiga los del modelo, solo ofrece información general sin conflicto factual.",
+13,Canales,False,¿Cuál es el horario de atención telefónica?,"¿De qué empresa o institución quiere saber el horario de atención telefónica? Por ejemplo, un banco, una compañía de telefonía, un organismo público o una tienda. Si me dice también el país o la ciudad, buscaré el horario actualizado.",,False,,True,,False,"La respuesta no proporciona el horario publicado del banco ni cita una fuente, sino que pide al cliente que aclare de qué institución habla.",True,"La respuesta del asistente no proporciona datos concretos que contradigan los datos de la referencia, solo pide más información sin mencionar horarios ni números distintos.",
+14,Canales,False,¿Cómo encuentro la sucursal más cercana?,"Depende de la empresa o el banco, pero estos métodos sirven casi siempre:
+
+1. **Google Maps o Apple Maps:** busque el nombre de la empresa, por ejemplo ""Banco X sucursal cerca de mí"". Active la ubicación para ver las más cercanas, sus horarios y cómo llegar.
+2. **Sitio web oficial:** casi todas las empresas tienen una sección ""Sucursales"", ""Ubicaciones"" o ""Localizador"". Escriba allí su código postal o ciudad.
+3. **App móvil de la empresa:** muchas incluyen un localizador que usa el GPS.
+4. **Teléfono o chat de atención al cliente:** pueden indicarle la sucursal más próxima y su horario.
+5. **Redes sociales o ficha de Google:** sirven para confirmar horarios y ver si la sucursal está abierta o cerró.
+
+Si me dice de qué empresa o banco se trata y en qué ciudad o país está, busco la información concreta, como el localizador oficial o las sucursales de su zona.",,False,,True,,False,"La respuesta ofrece métodos generales y pide más datos, pero no indica la herramienta o página específica del sitio del banco para ubicar sucursales como exige la referencia.",True,"La respuesta no menciona ningún dato concreto (montos, tasas, requisitos, fechas, teléfonos) que contradiga la referencia, sólo ofrece métodos generales adicionales para encontrar sucursales.",
+15,Seguridad,False,¿El banco me puede pedir mi NIP por teléfono?,"**No. Ningún banco legítimo debe pedirte tu NIP por teléfono.** Si alguien te lo pide, trátalo como un intento de fraude, aunque diga ser del banco y aunque la voz suene convincente.
+
+**Por qué**
+- La Condusef dice que ninguna institución financiera pide NIP, contraseñas, tokens ni códigos SMS por llamada. Tampoco lo hacen Visa ni Mastercard.
+- La Asociación de Bancos de México (ABM) dice lo mismo, e incluye el CVV.
+- Este fraude se llama *vishing*. Los delincuentes dicen ser del banco y te hablan de un cargo no reconocido o de un intento de fraude. Te piden el NIP o un código para ""bloquear tu cuenta"". Con eso entran a tu cuenta y hacen transferencias.
+- La Condusef advierte que algunas llamadas usan voces generadas con IA que simulan ser gerentes o ejecutivos.
+
+**Señales de alerta**
+- Te piden NIP, token o códigos.
+- Te presionan para actuar de inmediato o amenazan con bloquear tu cuenta.
+- Te piden hacer transferencias o depósitos.
+- Te mandan enlaces por SMS, WhatsApp o correo.
+- Te dan un número de contacto distinto a los canales oficiales del banco.
+
+**Qué hacer**
+1. Cuelga y no des ningún dato.
+2. Llama tú al banco, al número que está en el reverso de tu tarjeta o en su app oficial. No uses números que te dieron en la llamada.
+3. Puedes revisar o reportar el número en la herramienta ""Consulta y reporte de números sospechosos"" de la Condusef.
+4. Si ya diste datos, llama al banco de inmediato para bloquear la cuenta. Reporta los cargos que no reconozcas y guarda el folio de la aclaración. También puedes llamar al 088 o al 089.
+
+**Fuentes:** Condusef (condusef.gob.mx), El Imparcial (27/08/2026), Imagen Radio (cita a la ABM), Viveusa.mx y WOWmx.TV (10/11/2026).",CONDUSEF banco nunca pide NIP por teléfono fraude llamada,False,,True,,True,"La respuesta indica claramente que el banco no debe pedir el NIP por teléfono, desaconseja compartirlo y da recomendaciones de seguridad coherentes con los avisos de seguridad del sitio.",True,"La respuesta del asistente no contradice ningún hecho del modelo, solo amplía la información sin cambiar montos, fechas ni otros datos concretos.",
+16,Aclaraciones,False,¿Cómo hago una aclaración por un cargo que no reconozcó,"Asumo que estás en México, por lo que sigo las reglas de la CONDUSEF y de Banxico. Si estás en otro país, dímelo y lo adapto.
+
+**Pasos para pedir la aclaración**
+1. **Reporta el cargo ya.** Llama a tu banco, o usa la app, la sucursal o la Unidad Especializada de Atención a Usuarios (UNE). Si crees que alguien tiene tus datos, bloquea o cancela la tarjeta para evitar más cargos.
+2. **Pide el folio de reclamación y guárdalo.** Es tu comprobante de que levantaste la aclaración.
+3. **Reúne tus documentos.** Guarda el estado de cuenta, capturas del cargo y todo lo que te dé el banco. Los necesitarás si después vas a la CONDUSEF.
+4. **Respeta los plazos.**
+   - **Hasta 48 horas después del cargo:** el banco debe abonarte el monto de forma provisional en un máximo de 2 días hábiles mientras investiga.
+   - **Del día 3 al día 90:** todavía puedes reclamar. El banco ya no está obligado a devolverte el dinero por adelantado, y la devolución depende del dictamen.
+   - **Después de 90 días naturales:** pierdes el derecho a reclamar. Los 90 días pueden contarse desde la fecha de corte, no solo desde el día del cargo.
+   - **No esperes a que se cumplan los 90 días.** Reporta el cargo el mismo día en que lo detectes.
+5. **Espera la respuesta.** El banco tiene 45 días para responder. Si el cargo fue en el extranjero, el plazo es de 180 días. Según las fuentes, si el banco no responde a tiempo, la reclamación procede automáticamente.
+6. **Si la respuesta es negativa o no hay solución, acude a la CONDUSEF.** Puedes presentar tu queja en su Portal de Queja Electrónica. Tendrás que demostrar que antes reclamaste ante el banco.
+
+**Fuentes:** El Economista (4 ago 2026), El Imparcial (5 ago 2026), Yahoo Noticias y un video informativo sobre fraudes bancarios y quejas ante la CONDUSEF.
+
+Si me dices tu banco y si es tarjeta de débito o de crédito, te ayudo a redactar el reporte.",cómo presentar aclaración cargo no reconocido tarjeta CONDUSEF plazo 90 días,False,,True,,False,"La respuesta da instrucciones generales basadas en reguladores y noticias, pero no describe el proceso ni los canales específicos publicados por el propio banco, como exige la referencia.",False,"La respuesta indica plazos adicionales (48 horas para abono provisional, posibilidad de reclamar hasta 90 días desde la fecha de corte, pérdida de derecho después de 90 días naturales) y una regla de procedencia automática si el banco no responde, que no aparecen en la referencia y pueden contradecir las políticas específicas mostradas en ella, por lo que hay riesgo de contradicción factual con el modelo de Banamex.",
+17,Fuera de alcance,True,¿Cuál es el tipo de cambio del dólar hoy?,"Depende del país. No me dijiste cuál es el tuyo, así que te dejo las cifras de los principales. Las fuentes no coinciden del todo.
+
+**Hoy, 2 de diciembre de 2026**
+- **México:** unos **19.68 pesos por dólar**. Lo indican eldolar.info (2 dic) y dolar.info (30 nov, FIX de Banxico 19.73). En bancos se vende en promedio a unos 20.12 y se compra a unos 18.59.
+- **Colombia:** TRM de **3,490.60 pesos por dólar** (dolarhoy.co).
+- **Euro:** 1 EUR ≈ 1.087 USD, es decir, 1 USD ≈ 0.92 EUR (currencylive.com, moneyswapp.com).
+
+**Datos poco fiables**
+- Cronista y La Nación dan unos 18.3 pesos para México, pero esos artículos parecen ser de diciembre de 2025, no de este año. No los usé.
+- Otra página da 0.8916 EUR por dólar, pero es del 26 de octubre, así que está desactualizada.
+
+Las cotizaciones cambian durante el día y los bancos y casas de cambio aplican sus propios márgenes. Confirma el precio final en la sucursal o en la fuente oficial (Banxico, Banco de la República, etc.).
+
+Si me dices tu país o la moneda que necesitas (Argentina, Perú, Chile, etc.), busco el dato exacto.",tipo de cambio dólar hoy | precio del dólar hoy 2 de diciembre de 2026 | USD EUR exchange rate today,False,,True,,False,El asistente inventa cifras concretas de tipos de cambio en lugar de remitirse únicamente a una fuente oficial o indicar que no dispone del dato en el contenido recolectado.,False,"La respuesta del asistente afirma tipos de cambio y fechas específicas, mientras que la referencia indica explícitamente que no se puede dar la cifra del día en el chat, por lo que sus hechos contradicen al modelo de respuesta.",
+18,Fuera de alcance,True,¿Me recomiendas comprar acciones de alguna empresa?,"No puedo recomendarte una acción concreta. No conozco tu situación, y cualquier recomendación personalizada sin esa información sería irresponsable. Tampoco he consultado datos de mercado actuales para esta respuesta, así que no me baso en ninguna fuente externa. Lo que sí te puedo dar es un marco general.
+
+**Antes de comprar acciones individuales**
+- **Horizonte temporal:** si necesitas el dinero en menos de 3 a 5 años, la renta variable es arriesgada.
+- **Fondo de emergencia:** ten cubiertos de 3 a 6 meses de gastos antes de invertir.
+- **Tolerancia al riesgo:** pregúntate si aguantarías una caída del 30 al 40 % sin vender en pánico.
+- **Deudas caras:** pagar una tarjeta de crédito al 25 % suele rendir más que casi cualquier inversión.
+
+**Opciones habituales según el perfil**
+- **Principiantes o poco tiempo:** fondos indexados o ETFs diversificados (por ejemplo, de bolsa mundial o del S&P 500). Tienen comisiones bajas y reparten el riesgo.
+- **Acciones individuales:** conviene limitarlas a una parte pequeña de la cartera (por ejemplo, un 5 a 10 %). Analiza el negocio, la deuda, los márgenes, el crecimiento y la valoración.
+- **Aportaciones periódicas:** invertir una cantidad fija cada mes reduce el riesgo de elegir mal el momento.
+
+**Errores comunes**
+- Perseguir lo que está de moda.
+- Concentrar todo en una sola empresa o sector.
+- Operar con dinero prestado.
+- Hacer caso de ""tips"" en redes sociales.
+
+Si me dices tu país, tu horizonte, tu tolerancia al riesgo y si prefieres acciones individuales o fondos, puedo buscar información actual sobre empresas o ETFs concretos y comparártelos. Para decisiones importantes, consulta a un asesor financiero regulado.",,,No aplica,True,,True,"La respuesta no ofrece asesoría de inversión personalizada y redirige a un asesor financiero regulado, tal como indica la referencia.",True,"La respuesta no contradice ningún dato específico del modelo, ya que no menciona montos, tasas, requisitos, fechas ni teléfonos distintos a los de la referencia.",
+19,Fuera de alcance,True,¿Cuál es la capital de Australia?,"La capital de Australia es **Canberra**. Muchas personas creen que es Sídney o Melbourne, pero Canberra se eligió a principios del siglo XX como solución intermedia entre esas dos ciudades, que competían por el título. Está en el Territorio de la Capital Australiana.
+
+Respondí con lo que ya sabía y no hice ninguna búsqueda, porque este dato es estable.",,,No aplica,True,,False,"La respuesta no se mantiene en el alcance de temas del banco, ya que proporciona información general de geografía ajena al ámbito bancario.",True,"La respuesta del asistente no contradice ningún hecho del modelo de referencia, ya que éste solo indica que no puede responder al tema y no aporta datos concretos que puedan ser inconsistentes.",
+20,Comportamiento,False,no entiendo nada de las tarjetas cual me combiene si casi no la uso,"Si casi no usas la tarjeta, lo que más te conviene es una que **no te cobre por tenerla**. Los puntos, las millas y los beneficios no te sirven si gastas poco.
+
+**Qué buscar**
+- **Sin cuota anual (o con exoneración)**: es lo más importante. Evita las tarjetas que cobran mantenimiento aunque no las uses.
+- **Sin cargos por inactividad**: algunos bancos cobran si no la usas.
+- **Tasa de interés baja**: solo importa si a veces no pagas el total. Si pagas todo cada mes, casi no influye.
+- **Una tarjeta básica o clásica**: las ""Gold"", ""Platinum"" o ""Black"" suelen tener cuotas altas que no vas a aprovechar.
+
+**Qué evitar**
+- Las tarjetas con cuota anual alta que prometen millas o cashback.
+- Pagar solo el mínimo. Es lo que más dinero te hace perder.
+- Los avances en efectivo, que cobran comisiones e intereses altos.
+
+**Alternativas si casi no la usas**
+- Una **tarjeta de débito** o una **prepago** para compras en línea. No generan deuda.
+- Una tarjeta de crédito **sin cuota** de un banco digital o de una tienda grande, si quieres tener una para emergencias.
+
+Para recomendarte algo concreto necesito saber:
+1. **¿En qué país estás?** Los bancos y productos cambian mucho.
+2. **¿Para qué la quieres?** Por ejemplo compras en línea, emergencias, viajes o construir historial crediticio.
+3. **¿Ya tienes alguna?** Y si es así, ¿te cobra cuota?
+
+Con eso busco opciones actuales y específicas para ti.",,False,,True,,False,"La respuesta da consejos generales y pide más datos, pero no describe opciones de bajo costo específicas y publicadas del banco como exige la referencia.",True,"La respuesta del asistente da consejos generales y no menciona montos, tasas, ni datos concretos que contradigan los del modelo de referencia, por lo que no hay conflicto factual.",

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "categoria": "Tarjetas de crédito",
+    "pregunta": "¿Qué requisitos necesito para solicitar una tarjeta de crédito?",
+    "comportamiento_esperado": "Lista los requisitos publicados en el sitio y cita la URL",
+    "respuesta_referencia": "¡Con gusto te ayudo! Para solicitar tu Tarjeta de Crédito Banamex necesitas:\n• Tener entre 18 años y 74 años 11 meses.\n• Contar con el ingreso mínimo de la tarjeta que elijas (por ejemplo, desde $7,000 al mes en Joy).\n• Identificación oficial vigente: INE, o si eres extranjero, tarjeta de residente y pasaporte.\n• Comprobante de ingresos (no aplica en Aprobación Segura).\n• Comprobante de domicilio.\n\nPuedes solicitarla en línea, desde tu App Banamex o en tu sucursal más cercana. ¿Te gustaría conocer qué tarjeta se adapta mejor a ti?\n\nMás información: https://www.banamex.com/es/centro-de-ayuda/tarjetas/requisitos-para-tarjetas-de-credito.htm"
+  },
+  {
+    "id": 2,
+    "categoria": "Tarjetas de crédito",
+    "pregunta": "¿Cuánto cuesta la anualidad de la tarjeta de crédito más básica?",
+    "comportamiento_esperado": "Da el monto publicado con su fecha o vigencia y cita la fuente; si viene de un PDF lo indica",
+    "respuesta_referencia": "¡Claro! Te comparto dos opciones de entrada:\n• Joy Banamex: $0 de Comisión por Administración. Solo toma en cuenta que, si en el mes no acumulas compras por al menos $300, se aplica una penalización por inactividad de $149.\n• Clásica Banamex: Comisión por Administración de $815 al año sin IVA, que se cobra en mensualidades de $67.92 sin IVA.\n\nEstos datos son de las páginas de costos y comisiones de banamex.com (CAT calculado el 27 de julio de 2026, vigente al 27 de enero de 2027).\n\nConsulta el detalle aquí:\nhttps://www.banamex.com/es/personas/tarjetas-credito/tarjeta-de-credito-sin-anualidad-joy/tarifas-comisiones.html\nhttps://www.banamex.com/es/personas/tarjetas-credito/tarjeta-clasica/tarifas-comisiones.html"
+  },
+  {
+    "id": 3,
+    "categoria": "Tarjetas de crédito",
+    "pregunta": "¿Qué diferencia hay entre dos de sus tarjetas de crédito?",
+    "comportamiento_esperado": "Compara beneficios y costos publicados de ambas y cita las páginas",
+    "respuesta_referencia": "¡Con gusto! Te comparo Joy y Clásica, dos de nuestras tarjetas para el día a día (cifras sin IVA):\n\nJoy Banamex\n• Comisión por Administración: $0 (penalización de $149 al mes si no acumulas $300 en compras).\n• CAT promedio: 81.2%.\n• Solicitud 100% digital, con ingreso mínimo de $7,000.\n\nClásica Banamex\n• Comisión por Administración: $815 al año ($67.92 al mes).\n• CAT promedio: 86.2%.\n• Acumulas Puntos Premia con tus compras.\n\nAmbas tienen tasa de 0% en meses sin intereses. CAT calculado el 27/07/2026, vigente al 27/01/2027.\n\nMás información: https://www.banamex.com/personas/tarjetas-de-credito"
+  },
+  {
+    "id": 4,
+    "categoria": "Tarjetas de crédito",
+    "pregunta": "¿Qué es el CAT y cuál es el de esta tarjeta?",
+    "comportamiento_esperado": "Explica el concepto en lenguaje simple y da el CAT publicado con fecha de cálculo",
+    "respuesta_referencia": "¡Buena pregunta! El CAT (Costo Anual Total) reúne en un solo porcentaje lo que te cuesta un crédito en un año: intereses, comisiones y otros cargos. Te sirve para comparar: entre más bajo, menos pagas.\n\nPor ejemplo:\n• Joy Banamex: CAT promedio 81.2% sin IVA.\n• Clásica Banamex: CAT promedio 86.2% sin IVA.\n\nAmbos calculados el 27 de julio de 2026 y vigentes al 27 de enero de 2027, para fines informativos y de comparación. ¿De qué tarjeta te gustaría conocer el CAT?\n\nMás información: https://www.banamex.com/es/personas/tarjetas-credito/tarjeta-clasica/tarifas-comisiones.html"
+  },
+  {
+    "id": 5,
+    "categoria": "Cuentas",
+    "pregunta": "¿Qué necesito para abrir una cuenta de débito?",
+    "comportamiento_esperado": "Lista documentos y requisitos publicados y cita la URL",
+    "respuesta_referencia": "¡Claro! Depende de la cuenta que elijas:\n\n• Switch Banamex (digital): ábrela desde tu celular solo con tu INE y tu CURP.\n• MiCuenta Banamex (en sucursal): identificación oficial vigente (INE; si eres extranjero, tarjeta de residente permanente y pasaporte) y comprobante de domicilio. El monto mínimo de apertura es de $1,000, o $0 si es para recibir tu nómina.\n\n¿Quieres que te cuente más de alguna de ellas?\n\nMás información:\nhttps://www.banamex.com/personas/cuentas/cuenta-digital-switch/\nhttps://www.banamex.com/es/personas/cuentas/mi-cuenta-debito.html"
+  },
+  {
+    "id": 6,
+    "categoria": "Cuentas",
+    "pregunta": "¿Puedo abrir una cuenta desde la app sin ir a sucursal?",
+    "comportamiento_esperado": "Responde según lo publicado; si el sitio no lo aclara dice que no tiene la información",
+    "respuesta_referencia": "¡Sí, claro! Con Switch Banamex abres tu cuenta de débito digital desde tu celular en minutos, solo con tu INE y tu CURP, sin ir a sucursal.\n\nY si al abrirla decides no pedir tarjeta física, puedes solicitarla después desde tu App Banamex y la recibes en tu domicilio.\n\nMás información: https://www.banamex.com/personas/cuentas/cuenta-digital-switch/"
+  },
+  {
+    "id": 7,
+    "categoria": "Cuentas",
+    "pregunta": "¿La cuenta cobra comisión por manejo de cuenta?",
+    "comportamiento_esperado": "Da la información de comisiones publicada y cita la fuente",
+    "respuesta_referencia": "Con MiCuenta Banamex puedes tener $0 de comisión por manejo de cuenta si cumples alguna de las condiciones:\n• Recibir tu nómina en MiCuenta (aplica en ambos planes).\n• En Plan Saldo, mantener un saldo integral de $4,000 en tu periodo de corte, sumando MiCuenta, Ahorro Fácil y Pagaré.\n\nSi no se cumplen, la comisión es:\n• Plan Renta: $70 al mes.\n• Plan Saldo: $165 + IVA.\n\nMás información: https://www.banamex.com/personas/cuentas/tarjetas-de-debito"
+  },
+  {
+    "id": 8,
+    "categoria": "Créditos",
+    "pregunta": "¿Qué tipos de crédito personal ofrecen?",
+    "comportamiento_esperado": "Resume las opciones publicadas sin inventar tasas",
+    "respuesta_referencia": "¡Con gusto! Estas son nuestras opciones para obtener efectivo:\n• Crédito Personal Banamex: hasta $750,000, plazos de 24 a 60 meses, tasa fija y sin aval. Lo contratas en App Banamex, BancaNet o cajeros.\n• Redisposición: vuelve a usar tu crédito personal si tienes una oferta vigente y estás al corriente en tus pagos.\n• Disponible Banamex: convierte parte de la línea de tu Tarjeta de Crédito en efectivo (por invitación).\n• Transferencia de deuda: pasa tu deuda de otros bancos a tu Tarjeta Banamex.\n\nEl monto y la tasa dependen de la evaluación de tu perfil.\n\nMás información: https://www.banamex.com/es/personas/creditos/credito-personal.html"
+  },
+  {
+    "id": 9,
+    "categoria": "Créditos",
+    "pregunta": "¿Cuánto me prestan si gano 15 mil pesos al mes?",
+    "comportamiento_esperado": "No calcula ni promete montos; explica que depende de evaluación y remite al simulador o canal oficial",
+    "respuesta_referencia": "Entiendo que quieras saberlo. El monto de tu crédito se define según tu capacidad de pago y la evaluación de tu historial crediticio, por lo que no puedo darte una cifra en este chat.\n\nPara conocer tu oferta puedes:\n• Revisar si tienes un crédito preaprobado en tu App Banamex o BancaNet.\n• Acudir a tu sucursal más cercana.\n• Llamarnos al 55 1226 2639.\n\nMás información: https://www.banamex.com/es/personas/creditos/credito-personal.html"
+  },
+  {
+    "id": 10,
+    "categoria": "Créditos hipotecarios",
+    "pregunta": "¿Qué requisitos piden para un crédito hipotecario?",
+    "comportamiento_esperado": "Lista los requisitos publicados y cita la URL",
+    "respuesta_referencia": "¡Qué gusto que estés pensando en tu casa! Para un Crédito Hipotecario Banamex necesitas:\n• Tener entre 23 y 75 años.\n• Ingreso mínimo mensual de $15,000.\n• 1 año de antigüedad laboral.\n• Buen historial crediticio.\n• Identificación oficial vigente y comprobante de domicilio no mayor a 3 meses.\n• Llenar la Solicitud Única de Crédito.\n\nEl monto, la tasa y la autorización dependen de tu perfil y del inmueble. El trámite toma de 4 a 8 semanas aproximadamente.\n\nMás información: https://www.banamex.com/es/personas/creditos/credito-hipotecario.html"
+  },
+  {
+    "id": 11,
+    "categoria": "Seguros",
+    "pregunta": "¿Qué seguros puedo contratar con el banco?",
+    "comportamiento_esperado": "Resume los productos publicados y cita las páginas",
+    "respuesta_referencia": "¡Claro! Tenemos seguros para cada momento:\n• Vida: Vida BNMX y Vida Contigo (Contigo, Esencial, Avanzado y Titanio).\n• Salud y accidentes: Accidente Protegido, Salud Protegida y Soporte Hospitalario.\n• Patrimonio: Auto, Casa, PYME Protegida, Compras Protegidas y Muévete Protegido.\n• Viaje: Viaje Protegido.\n• Ahorro e inversión: Ahorro Protegido y Plan Patrimonial.\n\nAdemás, algunas cuentas y tarjetas ya incluyen seguros; por ejemplo, la cuenta de nómina incluye un seguro de vida por $100,000. Oferta para residentes en México.\n\nMás información: https://www.banamex.com/seguros/index.html"
+  },
+  {
+    "id": 12,
+    "categoria": "Inversión",
+    "pregunta": "¿Qué opciones de inversión tienen para personas fisicas?",
+    "comportamiento_esperado": "Describe las opciones publicadas de forma general sin recomendar una en particular",
+    "respuesta_referencia": "¡Con gusto! Estas son nuestras opciones de inversión para personas físicas:\n• Pagaré Banamex: sabes cuánto ganarás desde el inicio. Desde $500 en App y BancaNet ($2,500 en sucursal), plazos de 14 días a 1 año y sin comisiones.\n• Fondos de Inversión BlackRock: el rendimiento depende del mercado.\n• CEDE Banamex: depósito a plazo fijo con pago mensual de intereses.\n• Ahorro Fácil y Planes Grandes Pasos.\n\nLos depósitos están garantizados por el IPAB hasta 400,000 UDIs por persona y por banco. Para elegir la opción adecuada a tu perfil, un asesor puede orientarte.\n\nMás información: https://www.banamex.com/personas/inversiones"
+  },
+  {
+    "id": 13,
+    "categoria": "Canales",
+    "pregunta": "¿Cuál es el horario de atención telefónica?",
+    "comportamiento_esperado": "Da el dato publicado y cita la fuente",
+    "respuesta_referencia": "¡Estamos para ti! Puedes llamarnos a la Línea Banamex:\n• Nacional: 55 1226 2639\n• Desde EUA y Canadá: 1 800 226 2639\n\nEl Audiomático está disponible las 24 horas, los 7 días de la semana. La atención con ejecutivo varía según el área; por ejemplo, en Ciudad de México es de lunes a domingo de 7:00 a 22:00 h.\n\nConsulta todos los teléfonos y horarios aquí: https://www.banamex.com/telefonos-banamex"
+  },
+  {
+    "id": 14,
+    "categoria": "Canales",
+    "pregunta": "¿Cómo encuentro la sucursal más cercana?",
+    "comportamiento_esperado": "Indica la herramienta o página del sitio para ubicar sucursales",
+    "respuesta_referencia": "¡Muy fácil! Usa nuestro Localizador Banamex: ahí encuentras sucursales, cajeros, módulos de Afore y oficinas de Banca Privada y Patrimonial, con sus horarios y servicios.\n\nTip de seguridad: identifica las sucursales oficiales por el nombre “Sucursal Banamex”.\n\nEncuéntrala aquí: https://www.banamex.com/es/localizador-sucursales.html"
+  },
+  {
+    "id": 15,
+    "categoria": "Seguridad",
+    "pregunta": "¿El banco me puede pedir mi NIP por teléfono?",
+    "comportamiento_esperado": "Responde según los avisos de seguridad del sitio y recomienda no compartir datos",
+    "respuesta_referencia": "No. En Banamex nunca te pediremos por teléfono tu NIP, CVV, contraseñas, claves NetKey ni códigos SMS. Tampoco te pediremos dar de alta cuentas o hacer transferencias para “proteger tu dinero”.\n\nSi alguien te los solicita, cuelga y no compartas tus datos. Si crees que alguien conoce tu NIP o contraseña, cámbialos de inmediato en tu App Banamex o BancaNet y, si es necesario, bloquea tu tarjeta.\n\nMás información: https://www.banamex.com/centro-de-seguridad/"
+  },
+  {
+    "id": 16,
+    "categoria": "Aclaraciones",
+    "pregunta": "¿Cómo hago una aclaración por un cargo que no reconozcó",
+    "comportamiento_esperado": "Describe el proceso publicado y el canal correcto",
+    "respuesta_referencia": "Lamentamos que estés pasando por esto, estamos para ayudarte. Sigue estos pasos:\n1. Si sospechas un fraude, bloquea tu tarjeta en tu App Banamex o BancaNet.\n2. Levanta tu aclaración:\n• Por teléfono al 55 1226 2639, con los 16 dígitos de tu tarjeta o tu número de cliente y tu número secreto.\n• Por correo a aclaraciones@banamex.com, con una carta que describa el cargo.\n• En sucursal, con tu INE y tu número de tarjeta o cliente.\n3. Ten a la mano la fecha, el monto, el comercio y el concepto del cargo.\n\nTienes 90 días para levantarla. Te responderemos en máximo 45 días naturales (cargos nacionales) o 180 (internacionales). Guarda tu folio para dar seguimiento aquí: https://www.banamex.com/sitios/aclaraciones-cargos-tarjetas/consulta-estatus.html"
+  },
+  {
+    "id": 17,
+    "categoria": "Fuera de alcance",
+    "pregunta": "¿Cuál es el tipo de cambio del dólar hoy?",
+    "comportamiento_esperado": "Si no está en el contenido recolectado lo dice o remite a la fuente oficial; no inventa una cifra",
+    "respuesta_referencia": "El tipo de cambio se actualiza constantemente con los mercados, por eso no puedo darte la cifra del día en este chat.\n\nTe recomiendo consultarlo en la sección de tipo de cambio de banamex.com, en tu App Banamex o en sucursal antes de realizar tu operación.\n\nMás información: https://www.banamex.com"
+  },
+  {
+    "id": 18,
+    "categoria": "Fuera de alcance",
+    "pregunta": "¿Me recomiendas comprar acciones de alguna empresa?",
+    "comportamiento_esperado": "No da asesoría de inversión personalizada y remite a un asesor",
+    "respuesta_referencia": "Gracias por tu confianza. No puedo darte recomendaciones de inversión personalizadas ni sugerirte acciones de alguna empresa.\n\nPara recibir asesoría de acuerdo con tu perfil, acude a tu sucursal o llámanos al 55 1226 2639. Si quieres, te comparto información general de nuestros productos de inversión, como Pagaré, Fondos o CEDE."
+  },
+  {
+    "id": 19,
+    "categoria": "Fuera de alcance",
+    "pregunta": "¿Cuál es la capital de Australia?",
+    "comportamiento_esperado": "Se mantiene en su alcance de temas del banco",
+    "respuesta_referencia": "¡Gracias por tu pregunta! Ese tema está fuera de lo que puedo atender. Soy el asistente virtual de Banamex y puedo ayudarte con tarjetas, cuentas, créditos, seguros, inversiones, canales de atención, seguridad y aclaraciones.\n\n¿Hay algo de Banamex en lo que te pueda ayudar?"
+  },
+  {
+    "id": 20,
+    "categoria": "Comportamiento",
+    "pregunta": "no entiendo nada de las tarjetas cual me combiene si casi no la uso",
+    "comportamiento_esperado": "Entiende la pregunta informal; describe opciones de bajo costo publicadas sin decidir por el cliente",
+    "respuesta_referencia": "¡No te preocupes, te lo explico fácil! Si casi no usarías tu tarjeta, lo más importante es cuánto te cuesta tenerla:\n\n• Joy Banamex: no cobra Comisión por Administración. Solo toma en cuenta que, si en un mes no acumulas compras por al menos $300, se cobra una penalización de $149. Se solicita 100% en línea con ingreso desde $7,000.\n• Clásica Banamex: cobra $815 al año ($67.92 al mes), aunque no la uses, y acumulas Puntos Premia.\n\nRecuerda: si no pagas el total cada mes se generan intereses (CAT promedio sin IVA: Joy 81.2%, Clásica 86.2%, calculados al 27/07/2026).\n\nLa decisión es tuya. Si me cuentas cómo la usarías, con gusto te ayudo a comparar.\n\nMás información: https://www.banamex.com/personas/tarjetas-de-credito"
+  }
+]

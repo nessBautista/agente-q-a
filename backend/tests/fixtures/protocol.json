@@ -1,0 +1,10 @@
+{
+  "user_message": {"type": "user_message", "thread_id": "thread-1", "text": "What is the capital of France?"},
+  "ui_action": {"type": "ui_action", "thread_id": "thread-1", "name": "ask", "message": "Tell me more about Paris"},
+  "run_started": {"type": "run_started", "run_id": "run-1"},
+  "step": {"type": "step", "run_id": "run-1", "node": "agent", "summary": "Searching: capital of France"},
+  "text": {"type": "text", "run_id": "run-1", "text": "Paris."},
+  "a2ui": {"type": "a2ui", "run_id": "run-1", "messages": [{"version": "1.0", "createSurface": {"surfaceId": "answer", "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json", "components": [{"id": "root", "component": "Card", "child": "title"}, {"id": "title", "component": "Text", "text": "Paris."}]}}]},
+  "run_finished": {"type": "run_finished", "run_id": "run-1"},
+  "error": {"type": "error", "run_id": "run-1", "message": "The model call failed."}
+}

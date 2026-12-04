@@ -1,0 +1,220 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: agent-chat host. A small network and one EC2 instance that runs the backend image.
+
+Parameters:
+  ImageTag:
+    Type: String
+    Description: Tag of the backend image in ECR that the instance runs on first boot.
+  InstanceType:
+    Type: String
+    Default: t4g.small
+    AllowedValues: [t4g.micro, t4g.small]
+  AmiId:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/ami-amazon-linux-latest/al2023-ami-kernel-default-arm64
+Resources:
+  # --- Network: one VPC, one public subnet, a route to the internet ---
+  Vpc:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.50.0.0/16
+      EnableDnsSupport: true
+      EnableDnsHostnames: true
+      Tags:
+        - { Key: Name, Value: agent-chat }
+
+  InternetGateway:
+    Type: AWS::EC2::InternetGateway
+
+  GatewayAttachment:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties:
+      VpcId: !Ref Vpc
+      InternetGatewayId: !Ref InternetGateway
+
+  PublicSubnet:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.50.1.0/24
+      MapPublicIpOnLaunch: true
+      Tags:
+        - { Key: Name, Value: agent-chat-public }
+
+  RouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref Vpc
+
+  DefaultRoute:
+    Type: AWS::EC2::Route
+    DependsOn: GatewayAttachment
+    Properties:
+      RouteTableId: !Ref RouteTable
+      DestinationCidrBlock: 0.0.0.0/0
+      GatewayId: !Ref InternetGateway
+
+  SubnetRoute:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref PublicSubnet
+      RouteTableId: !Ref RouteTable
+  # --- Firewall: the app port in, everything out ---
+  SecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: agent-chat host. App port open to the internet, no SSH.
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - Description: Chat clients
+          IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp: 0.0.0.0/0
+
+  # --- Identity: what the instance itself may do in AWS ---
+  HostRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: ec2.amazonaws.com }
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+        - arn:aws:iam::aws:policy/AmazonEC2ContainerRegistryReadOnly
+      Policies:
+        - PolicyName: agent-chat-host
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: ReadItsOwnSecrets
+                Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Sub "arn:aws:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:agent-chat/*"
+              - Sid: WriteItsOwnLogs
+                Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !Sub "arn:aws:logs:${AWS::Region}:${AWS::AccountId}:log-group:/agent-chat/backend:*"
+
+  InstanceProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref HostRole]
+  # --- Compute: one instance that installs Docker and runs the image ---
+  # The run script below is written on first boot only. To change it, rename this
+  # resource (Host, HostV2, ...): CloudFormation then replaces the instance, and
+  # the new one boots with the new script. The address stays; it belongs to ElasticIp.
+  Host:
+    Type: AWS::EC2::Instance
+    DependsOn: DefaultRoute
+    Properties:
+      ImageId: !Ref AmiId
+      InstanceType: !Ref InstanceType
+      SubnetId: !Ref PublicSubnet
+      SecurityGroupIds: [!Ref SecurityGroup]
+      IamInstanceProfile: !Ref InstanceProfile
+      Tags:
+        - { Key: Name, Value: agent-chat }
+      UserData:
+        Fn::Base64:
+          Fn::Sub:
+            - |
+              #!/bin/bash
+              set -euo pipefail
+              exec > >(tee -a /var/log/agent-chat-bootstrap.log) 2>&1
+              dnf install -y docker
+              systemctl enable --now docker
+              cat > /usr/local/bin/agent-chat-run <<'SCRIPT'
+              #!/bin/bash
+              # Usage: agent-chat-run <image tag>. Replaces the running container.
+              set -euo pipefail
+              secret() {
+                aws secretsmanager get-secret-value --region ${AWS::Region} \
+                  --secret-id "agent-chat/$1" --query SecretString --output text
+              }
+              OPENROUTER_API_KEY="$(secret openrouter-api-key)"
+              TAVILY_API_KEY="$(secret tavily-api-key)"
+              CLIENT_TOKEN="$(secret client-token)"
+              # Optional: with no key, the server runs without traces.
+              LANGSMITH_API_KEY="$(secret langsmith-api-key 2>/dev/null || true)"
+              LANGSMITH_TRACING="false"
+              if [ -n "$LANGSMITH_API_KEY" ]; then LANGSMITH_TRACING="true"; fi
+              aws ecr get-login-password --region ${AWS::Region} |
+                docker login --username AWS --password-stdin ${Registry}
+              docker pull ${RepositoryUri}:$1
+              docker rm -f agent-chat 2>/dev/null || true
+              docker run -d --name agent-chat --restart unless-stopped -p 80:8000 \
+                -e OPENROUTER_API_KEY="$OPENROUTER_API_KEY" \
+                -e TAVILY_API_KEY="$TAVILY_API_KEY" \
+                -e CLIENT_TOKEN="$CLIENT_TOKEN" \
+                -e LANGSMITH_API_KEY="$LANGSMITH_API_KEY" \
+                -e LANGSMITH_TRACING="$LANGSMITH_TRACING" \
+                -e LANGSMITH_PROJECT="agent-chat-aws" \
+                -e IMAGE_TAG="$1" \
+                --log-driver awslogs \
+                --log-opt awslogs-region=${AWS::Region} \
+                --log-opt awslogs-group=/agent-chat/backend \
+                --log-opt awslogs-stream=backend \
+                ${RepositoryUri}:$1
+              SCRIPT
+              chmod +x /usr/local/bin/agent-chat-run
+              /usr/local/bin/agent-chat-run ${ImageTag}
+            - RepositoryUri: !ImportValue agent-chat-RepositoryUri
+              Registry: !Sub "${AWS::AccountId}.dkr.ecr.${AWS::Region}.amazonaws.com"
+
+  ElasticIp:
+    Type: AWS::EC2::EIP
+    DependsOn: GatewayAttachment
+    Properties:
+      Domain: vpc
+      InstanceId: !Ref Host
+
+  # --- Front door: an https address for the web client, with no domain of our own ---
+  Distribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: agent-chat web client
+        PriceClass: PriceClass_100
+        HttpVersion: http2
+        Origins:
+          - Id: agent-chat-host
+            # CloudFront needs a name, not an address. This is the public DNS
+            # name AWS gives the Elastic IP: ec2-1-2-3-4.us-east-2.compute.amazonaws.com
+            DomainName: !Sub
+              - "ec2-${Dashed}.${AWS::Region}.compute.amazonaws.com"
+              - Dashed: !Join ["-", !Split [".", !GetAtt ElasticIp.PublicIp]]
+            CustomOriginConfig:
+              HTTPPort: 80
+              OriginProtocolPolicy: http-only
+              OriginReadTimeout: 60
+        DefaultCacheBehavior:
+          TargetOriginId: agent-chat-host
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods: [GET, HEAD, OPTIONS, PUT, POST, PATCH, DELETE]
+          CachedMethods: [GET, HEAD]
+          Compress: true
+          # Managed policies. CachingDisabled: every request reaches the server.
+          CachePolicyId: 4135ea2d-6df8-44a3-9df3-4b5a84be39ad
+          # AllViewerAndCloudFrontHeaders-2022-06: forwards cookies and the
+          # WebSocket headers, and adds CloudFront-Forwarded-Proto.
+          OriginRequestPolicyId: 33f36d7e-f396-46d9-90e0-52428a34d9dc
+        ViewerCertificate:
+          CloudFrontDefaultCertificate: true
+
+Outputs:
+  InstanceId:
+    Value: !Ref Host
+  PublicIp:
+    Value: !Ref ElasticIp
+  SocketUrl:
+    Value: !Sub "ws://${ElasticIp}/ws"
+  WebUrl:
+    Description: The https address of the web client.
+    Value: !Sub "https://${Distribution.DomainName}"

@@ -1,0 +1,52 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: agent-chat foundation. Image repository, secrets and log group. Created once.
+
+Resources:
+  Repository:
+    Type: AWS::ECR::Repository
+    Properties:
+      RepositoryName: agent-chat
+      EmptyOnDelete: true
+
+  # Created empty. You set the values from the terminal; no template ever sees them.
+  OpenRouterApiKey:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: agent-chat/openrouter-api-key
+      Description: OpenRouter API key for the LLM.
+
+  TavilyApiKey:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: agent-chat/tavily-api-key
+      Description: Tavily API key for web search.
+
+  # Optional. Without a value the server runs the same, without traces.
+  LangSmithApiKey:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: agent-chat/langsmith-api-key
+      Description: LangSmith API key. When set, the server sends its traces to LangSmith.
+
+  # AWS generates this one for you.
+  ClientToken:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Name: agent-chat/client-token
+      Description: Shared token the iOS app sends when it opens the socket.
+      GenerateSecretString:
+        PasswordLength: 40
+        ExcludePunctuation: true
+
+  LogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: /agent-chat/backend
+      RetentionInDays: 14
+
+Outputs:
+  RepositoryUri:
+    Description: Where the backend image is pushed and pulled.
+    Value: !GetAtt Repository.RepositoryUri
+    Export:
+      Name: agent-chat-RepositoryUri

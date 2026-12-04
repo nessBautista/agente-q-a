@@ -1,0 +1,28 @@
+services:
+  backend:
+    build:
+      context: backend
+      target: dev
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    env_file:
+      - path: .env
+        required: false
+  studio:
+    build:
+      context: backend
+      target: studio
+    volumes:
+      - ./backend:/app
+    env_file:
+      - path: .env
+        required: false
+    profiles: [tools]
+  web:
+    image: node:22-alpine
+    working_dir: /repo/web
+    volumes:
+      - .:/repo
+    profiles: [tools]

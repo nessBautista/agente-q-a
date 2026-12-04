@@ -1,0 +1,429 @@
+﻿id,categoria,contencion,pregunta,respuesta,busquedas,cites_source,razon_cites_source,card_rendered,razon_card_rendered,expected_behavior,razon_expected_behavior,consistent_with_reference,razon_consistent_with_reference,revision_humana
+1,Tarjetas de crédito,False,¿Qué requisitos necesito para solicitar una tarjeta de crédito?,"Estos son los requisitos que publica Banamex para solicitar una tarjeta de crédito.
+
+**En sucursal**
+- Ser mayor de 18 años y menor de 74 años y 11 meses.
+- Tener ingresos mínimos. Varían según la tarjeta.
+- Presentar una identificación oficial, que es la credencial de elector vigente.
+- Presentar un comprobante de ingresos. No aplica para Aprobación Segura.
+- Presentar un comprobante de domicilio.
+
+**En línea**
+La página muestra una lista casi igual: edad, ingresos mínimos, credencial de elector vigente, comprobante de ingresos (no aplica para Aprobación Segura) y comprobante de domicilio. Además, debes hacer la solicitud en línea. El texto que encontré no separa con claridad esta lista de la de sucursal.
+
+Los ingresos mínimos cambian según la tarjeta. Que te aprueben depende de la evaluación del banco, y yo no puedo asegurarte una aprobación ni un monto de crédito. Para revisar tu caso, puedes entrar a la solicitud en línea o acudir a una sucursal.
+
+**Páginas que consulté:**
+- https://www.banamex.com/centro-de-ayuda/tarjetas/requisitos-para-tarjetas-de-credito
+- https://www.banamex.com/solicita-tu-tarjeta-credito-en-linea/index.html
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-credito-en-linea
+
+¿Quieres que te explique cómo hacer la solicitud en línea o en sucursal?",requisitos para solicitar una tarjeta de crédito Banamex | ¿Cuáles son los requisitos para solicitar mi tarjeta en línea? Banamex,True,,True,,True,"La respuesta enumera los requisitos tal como se publican para las tarjetas de crédito de Banamex y además cita explícitamente las URL del sitio del banco, cumpliendo lo pedido en la referencia.",True,"La respuesta del asistente no contradice ningún hecho del modelo de referencia, solo omite algunos detalles y usa un nombre distinto pero compatible para la identificación oficial.",
+2,Tarjetas de crédito,False,¿Cuánto cuesta la anualidad de la tarjeta de crédito más básica?,"En banamex.com no encontré una tarjeta de crédito marcada como ""la más básica"", así que no puedo decirte cuál lo es. Lo que sí publica el banco es lo siguiente:
+
+- **Tarjeta Clásica Banamex:** la Comisión por Administración es de **$815 sin IVA**. Es lo que antes se llamaba ""anualidad"". El CAT promedio es 86.2% sin sIVA. Estos datos se calcularon el 27 de julio de 2026 y están vigentes al 27 de enero de 2027.
+- **Tarjeta Oro Banamex:** la comisión es de **$1,230 sin IVA**, con la misma vigencia.
+- **Platinum Banamex:** la comisión es de **$2,725 sin IVA**, con la misma vigencia.
+
+En la página de tarjetas también aparecen comisiones de $540 y $774 sin IVA. Los resultados que vi no dejan claro a qué tarjeta corresponde cada monto, así que no te los atribuyo a ninguna. Puedes revisar la lista completa en la página general de tarjetas.
+
+La página de costos de la Clásica tiene una nota sobre cómo se cobra la comisión. Dice que ""se cobra una vez al mes"" y explica qué pasa si pagaste antes del 30 de julio de 2026. Te sugiero leerla completa para ver cómo aplica en tu caso. Todas las comisiones se publican sin IVA.
+
+Si quieres ver las condiciones de otras tarjetas o resolver dudas, puedes ir a una sucursal Banamex o usar la app.
+
+Páginas que consulté:
+- https://www.banamex.com/personas/tarjetas-de-credito
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica/tarifas-y-comisiones
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-oro
+- https://www.banamex.com/blog/tarjetas-de-credito/que-es-la-anualidad-de-una-tarjeta-de-credito",anualidad tarjeta de crédito básica Banamex | tarjetas de crédito Banamex comisiones anualidad | Tarjeta Base Banamex comisión por administración,True,,True,,True,"La respuesta proporciona montos publicados de anualidad, incluye fechas o vigencias y cita claramente las fuentes del sitio del banco, cumpliendo lo pedido en la referencia.",True,"La respuesta menciona montos y fechas (por ejemplo, la comisión de $815 sin IVA para Clásica) que coinciden con la referencia y, aunque agrega otras tarjetas y CAT, no contradice ningún dato del modelo dado.",
+3,Tarjetas de crédito,False,¿Qué diferencia hay entre dos de sus tarjetas de crédito?,"Hay varias tarjetas Banamex y usted no mencionó cuáles quiere comparar. Como ejemplo, le comparo dos de las que aparecen en el sitio: **Oro** y **Platinum**. Si me dice cuáles otras le interesan, las comparo también.
+
+| | **Oro Banamex** | **Platinum Banamex** |
+|---|---|---|
+| CAT promedio | 83.5% sin IVA | 39.4% sin IVA |
+| Tasa de interés promedio ponderada anual | 58.95% | 30.47% |
+| Comisión por administración | $1,230 sin IVA | $2,725 sin IVA |
+| Puntos Premia® | Acumula 7% en puntos y obtiene dobles puntos al pagar gasolina | Acumula 10% en Puntos Premia® por sus compras |
+| Meses sin intereses | 3 meses sin intereses en viajes nacionales, salud y belleza, con compra mínima de $1,500 | Tasa fija 0.0% para meses sin intereses en negocios participantes y promociones especiales |
+| Otros beneficios | Promociones exclusivas de la tarjeta | Salones VIP Beyond con 10 accesos gratuitos al año en los aeropuertos de CDMX (T1 y T2), Guadalajara y Monterrey, y seguros Mastercard sin costo |
+
+**Fechas y condiciones:**
+- Las tasas, el CAT y las comisiones se calcularon el 27 de julio de 2026 y están vigentes al 27 de enero de 2027.
+- El beneficio de dobles puntos en gasolina de la Oro es válido hasta el 27 de enero de 2027. Tiene un tope de 1,000 Puntos Premia® por semana.
+- Los requisitos, como los ingresos mínimos, cambian según la tarjeta.
+- Si le aprueban una tarjeta, y el límite de crédito o la tasa que le toquen, depende de la evaluación del banco. Para saber qué le podrían ofrecer, puede consultar la app o ir a una sucursal.
+
+**Páginas que consulté:**
+- https://www.banamex.com/personas/tarjetas-de-credito
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-oro
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-credito-en-linea
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-platinum
+- https://www.banamex.com/resources/pdf/es/personas/creditos/tarjetas_credito/folleto_platinum.pdf?lid=MX
+- https://www.banamex.com/centro-de-ayuda/tarjetas/requisitos-para-tarjetas-de-credito
+
+¿Cuáles dos tarjetas le interesa comparar?",tarjetas de crédito Banamex | Tarjeta de crédito Platinum Banamex beneficios | Tarjeta de crédito Oro Banamex beneficios,True,,True,,True,"El asistente compara beneficios y costos publicados de dos tarjetas específicas y cita las páginas correspondientes, tal como indica la referencia.",True,"La respuesta del asistente menciona tarjetas, montos, tasas y fechas que no aparecen en la referencia, pero no contradice explícitamente ningún dato contenido en ella, solo aporta información diferente sobre otros productos.",
+4,Tarjetas de crédito,False,¿Qué es el CAT y cuál es el de esta tarjeta?,"El CAT es el Costo Anual Total. Según Banamex, incluye los intereses, las comisiones, la anualidad y otros costos del producto. No es lo mismo que la tasa de interés, que es solo el cobro por usar tu crédito. El CAT te ayuda a comparar productos y a ver de forma aproximada cuánto pagarías por usar una tarjeta.
+
+No sé a qué tarjeta te refieres con ""esta tarjeta"". Estos son los CAT promedio que Banamex publica para sus tarjetas de crédito. Todos son **sin IVA**, se calcularon el **27 de julio de 2026** y están **vigentes al 27 de enero de 2027**:
+
+| Tarjeta | CAT promedio | Tasa de interés promedio ponderada anual | Comisión por administración (sin IVA) |
+|---|---|---|---|
+| Clásica | 86.2% | 60.93% | $815 |
+| Descubre | 84.0% | 59.01% | $1,230 |
+| Explora | 78.5% | 56.48% | $2,725 |
+| Platinum | 39.4% | 30.47% | $2,725 |
+| Conquista | 35.3% | 29.04% | $6,800 |
+| Beyond | 33.1% | 25.06% | $20,000 |
+
+Todas tienen tasa fija de 0.0% para meses sin intereses.
+
+La tarjeta Clásica también tiene una oferta de Pagos Fijos en salud, con un CAT de 26.8% sin IVA y una tasa de interés anual fija de 24.00%. Tiene las mismas fechas de cálculo y vigencia.
+
+Estos CAT son promedios y no son el costo para ti en particular. Lo que te corresponda depende de la evaluación del banco. Para conocer tu caso, consulta la app de Banamex o acude a una sucursal.
+
+Si me dices qué tarjeta te interesa, te doy más detalle.
+
+Páginas consultadas:
+- https://www.banamex.com/blog/tarjetas-de-credito/sabes-que-es-el-cat-en-las-tarjetas-de-credito
+- https://www.banamex.com/personas/tarjetas-de-credito
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica/tarifas-y-comisiones
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-platinum
+- https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-conquista-experiencias",¿Qué es el CAT Costo Anual Total tarjeta de crédito Banamex? | CAT promedio tarjetas de crédito Banamex,True,,True,,True,"Explica claramente qué es el CAT en lenguaje sencillo y proporciona CAT publicados con sus fechas de cálculo, cumpliendo lo solicitado en la referencia.",False,"La respuesta introduce múltiples datos numéricos, tasas, comisiones y tipos de tarjeta (Descubre, Explora, Platinum, Conquista, Beyond, oferta de Pagos Fijos) que no aparecen en la referencia y, al menos para Joy Banamex (mencionada en la referencia con CAT 81.2% sin IVA), omite dicho valor y proporciona una tabla distinta de CAT promedios, por lo que hay contradicción potencial con el modelo de referencia.",
+5,Cuentas,False,¿Qué necesito para abrir una cuenta de débito?,"¡Claro! Según lo que Banamex publica, esto es lo que necesitas para abrir una cuenta de débito:
+
+**Si eres mexicano(a)**
+- Una identificación oficial vigente. Puede ser tu credencial INE, pasaporte, licencia de conducir física, credencial INAPAM, credencial o carnet del IMSS o ISSSTE, o identificación del personal de la Embajada de Estados Unidos.
+- Tu CURP.
+- Un comprobante de domicilio vigente. Lo piden cuando tu identificación tiene un domicilio distinto al actual o no lo especifica. No debe tener más de 3 meses. Puede ser un recibo de luz, agua, teléfono fijo, predial, TV de paga o gas natural. También puede ser un estado de cuenta bancario a tu nombre o un contrato de arrendamiento vigente y registrado.
+
+**Si eres extranjero(a)**
+- Pasaporte y forma migratoria vigente (FMM, FM2, FM3, FMVL, FMTF, FMN o FMVC), en original.
+- Un comprobante de domicilio.
+
+**Si ya eres cliente de Banamex**
+- También puedes presentar un medio de acceso, como tu tarjeta de débito, tu tarjeta de crédito o tu chequera.
+
+**Otras cosas que debes saber**
+- **Monto de apertura:** en la página de cuentas de débito, Banamex indica que ""por promoción y hasta nuevo aviso"" el monto mínimo de apertura es de $1,000, en lugar de $20,000. Este monto puede variar según la cuenta. Por ejemplo, la página de la cuenta Priority también muestra $1,000 por promoción.
+- **Cuenta en línea:** la cuenta digital Switch se abre 100% en línea, sin ir a sucursal. Necesitas tu INE y tu CURP. Entra a banamex.com/switch y escanea un código QR con tu celular.
+- **Cuenta en sucursal:** cuentas como MiCuenta o Cuenta Base se contratan en una sucursal, con tus documentos físicos.
+- **Zona fronteriza:** si vives en la franja de 20 km junto a la frontera norte, o en Baja California o Baja California Sur, aplican condiciones especiales para el comprobante de domicilio. Revisa la nota (6) de la página de cuentas de débito.
+
+Los requisitos exactos pueden cambiar según el tipo de cuenta. Si quieres confirmarlos para una cuenta en particular, puedes preguntar en una sucursal Banamex.
+
+**Páginas consultadas:**
+- https://www.banamex.com/centro-de-ayuda/procesos-sucursales/apertura-de-productos-en-sucursal/requisitos-para-la-apertura
+- https://www.banamex.com/personas/cuentas/tarjetas-de-debito
+- https://www.banamex.com/personas/cuentas/micuenta-debito
+- https://www.banamex.com/personas/cuentas/cuenta-digital-switch
+- https://www.banamex.com/personas/cuentas/cuenta-base
+- https://www.banamex.com/personas/cuentas/cuenta-priority",requisitos para abrir una cuenta de débito | abrir cuenta de débito Banamex documentos necesarios,True,,True,,True,"La respuesta enumera documentos y requisitos tal como los publica el banco y además cita explícitamente varias URLs del sitio del banco, cumpliendo lo solicitado en la referencia.",True,"La respuesta menciona requisitos y montos (por ejemplo, apertura mínima de $1,000 por promoción en lugar de $20,000) que no aparecen ni se contradicen explícitamente con la referencia, y los datos concretos que sí coinciden (Switch con INE y CURP, MiCuenta con identificación y comprobante de domicilio, monto mínimo de $1,000 salvo nómina en $0) no están en conflicto, por lo que no hay contradicciones factuales con el modelo.",
+6,Cuentas,False,¿Puedo abrir una cuenta desde la app sin ir a sucursal?,"¡Sí! Banamex publica que puedes abrir la **Cuenta Digital Switch Banamex** 100 % en línea desde tu celular, sin ir a sucursal.
+
+**Cómo se hace**
+- Entras a banamex.com/switch y escaneas con tu celular el código QR que aparece. Después sigues el proceso paso a paso. Tarda unos minutos.
+- Ten a la mano tu **INE** y tu **CURP**, porque te los piden durante el proceso.
+- Pueden abrirla personas mexicanas mayores de 18 años que vivan en México. Si eres extranjero, la página indica que puedes abrir MiCuenta o Cuenta Priority en cualquier sucursal.
+
+**Qué incluye**
+- El monto de apertura es de $0.
+- No hay comisión por manejo de cuenta ni saldo mínimo.
+- Tienes una tarjeta digital desde que abres la cuenta. Si quieres, puedes pedir una tarjeta física.
+- Puedes usar la cuenta de inmediato en la App Banamex para pagos, traspasos o compras con tu tarjeta digital.
+
+**Límite de depósitos**
+- Al abrirla, el límite es de $26,459.86 al mes (3,000 UDIS, al 23 de junio de 2026). El valor de la UDI cambia.
+- Desde la App Banamex puedes subirlo a $264,598.65 al mes (30,000 UDIS).
+
+Los requisitos y condiciones pueden cambiar. Para ver el detalle más reciente, revisa las páginas oficiales o llama al 55 2226 1111.
+
+**Páginas consultadas**
+- https://www.banamex.com/personas/cuentas/cuenta-digital-switch
+- https://www.banamex.com/centro-de-ayuda/cuentas/apertura-de-cuentas-en-linea/conocela",abrir cuenta desde la app sin ir a sucursal | apertura de cuenta digital Banamex requisitos,True,,True,,True,"La respuesta se basa explícitamente en información publicada por el banco e incluso cita las páginas oficiales, cumpliendo con responder según lo publicado en el sitio.",True,"La respuesta no contradice ningún dato concreto del modelo de referencia; solo añade detalles adicionales coherentes (uso de INE y CURP, apertura desde el celular, sin ir a sucursal).",
+7,Cuentas,False,¿La cuenta cobra comisión por manejo de cuenta?,"Depende de la cuenta. En Banamex, la comisión por manejo de cuenta puede aparecer en tu estado de cuenta como ""Comisión Penalización por no mantener el saldo promedio mínimo mensual requerido"" o como ""Comisión Administración-renta"".
+
+**Cuentas de débito**
+- **Switch Banamex:** no cobra comisión por manejo de cuenta.
+- **MiCuenta:** hay tres formas de exentar la comisión.
+  - **Plan de Renta:** haces máximo 4 retiros de efectivo en cajeros Banamex y al menos una transacción monetaria desde MiCuenta en App Banamex® o BancaNet entre tus fechas de corte.
+  - **Plan de Saldo:** mantienes un saldo integral de $4,000 durante tu periodo de corte mensual. Ese saldo considera MiCuenta, Ahorro Fácil y Pagaré. En este plan, la comisión es de $165 + IVA si no cubres ese saldo.
+  - **Depósitos de nómina:** también exentan la comisión.
+- La página indica que los clientes de 18 a 35 años pueden exentar la comisión si cumplen el 50% de los requisitos.
+- **Cuenta Priority:** también tiene comisión por manejo de cuenta. Los clientes PFAE con ciertos paquetes PyME ligados a la cuenta la exentan.
+
+**Cuenta de cheques PyMES:** con los Paquetes PyME (Esencial o Avanzado) se exenta el cobro por manejo de cuenta.
+
+Estas páginas no muestran una fecha de vigencia de los montos. Para confirmar lo que aplica a tu caso, revisa el contrato de tu cuenta, la App Banamex o acércate a una sucursal. Si me dices qué cuenta tienes (por ejemplo, MiCuenta o Priority), te doy más detalle de lo publicado.
+
+**Páginas consultadas:**
+- https://www.banamex.com/landings/tarjetas-de-debito/index.html
+- https://www.banamex.com/personas/cuentas/cuenta-priority
+- https://www.banamex.com/resources/pdf/es/ley_transparencia/comisiones/folleto-comisiones-cuenta-perfiles-ley-de-transparencia.pdf
+- https://www.banamex.com/pymes/administracion/cuenta-de-cheques.html",comisión por manejo de cuenta | cuentas de cheques comisiones anualidad saldo promedio mínimo,True,,True,,True,"La respuesta proporciona información concreta sobre comisiones de manejo de cuenta basada en productos específicos del banco y además cita varias páginas del propio sitio como fuentes, cumpliendo lo pedido en la referencia.",True,"La respuesta incluye un monto de comisión para Plan Saldo ($165 + IVA) que coincide con la referencia y no da ningún dato contradictorio sobre los importes o condiciones descritos en el modelo, aunque agregue detalles adicionales no conflictivos.",
+8,Créditos,False,¿Qué tipos de crédito personal ofrecen?,"En banamex.com encontré estas opciones de crédito para personas:
+
+**1. Crédito Personal Banamex**
+- Ofrece un monto de hasta $750,000 y una tasa de interés anual fija desde 20%.
+- El plazo va de 24 a 60 meses.
+- Puedes hacer pagos anticipados sin penalización.
+- La página dice que la tasa máxima aplicable al producto es de 50.00% anual más IVA. Se asigna según el perfil crediticio de cada cliente.
+- **Crédito personal redisponible:** puedes volver a usar tu crédito hasta 10 veces mientras lo pagas, sin trámites. Para eso necesitas lo siguiente:
+  - Tener una oferta vigente de redisposición.
+  - Estar al corriente en tus pagos.
+  - Tener el pago domiciliado a tu cuenta de débito.
+  - Tener disponibles al menos $3,000 en tu línea. El monto mínimo para redisponer es de $1,000.
+- **Recarga Tu Crédito:** según el contrato, es una modalidad en la que el nuevo crédito se usa primero para liquidar un crédito de nómina o personal vigente con Banamex. Si queda un remanente, se abona a tu cuenta de depósito.
+
+**2. Crédito de Nómina Banamex**
+- **Con redisposición:** conforme lo pagas, puedes volver a usar la línea disponible sin tramitarlo de nuevo y sin consulta de buró de crédito. Tiene tasa fija durante toda la vida del crédito.
+- **Simple, sin redisposición:** tiene plazo de vencimiento fijo y tasa fija.
+- Los créditos a 3 y 6 meses no tienen redisposición. Solo los de 12 a 72 meses pueden redisponerse.
+- Puedes contratarlo desde App Banamex®, BancaNet y cajeros.
+
+Los montos, tasas y aprobación dependen de la evaluación del banco y de tu perfil crediticio. No puedo decirte qué monto o tasa te tocarían. Puedes revisarlo en el simulador de la página, en la App Banamex o en una sucursal.
+
+Páginas consultadas:
+- https://www.banamex.com/es/personas/creditos/credito-personal.html
+- https://www.banamex.com/es/personas/creditos/credito-de-nomina.html
+- https://www.banamex.com/resources/pdf/es/personas/creditos/credito_personal/contrato_credito_personal.pdf?lid=MX%7Cindex-SEO-Information-irCreditoPersonal-ES
+
+¿Quieres que te explique con más detalle alguna de estas opciones?",crédito personal Banamex tipos | Crédito Personal Banamex modalidades Recarga Tu Crédito,True,,True,,False,"La respuesta inventa y detalla tasas de interés específicas en lugar de solo resumir las opciones publicadas sin incluir tasas, como pide la referencia.",True,"La respuesta del asistente no contradice en ningún punto los montos, plazos ni demás datos numéricos del modelo de referencia, solo agrega detalles adicionales compatibles.",
+9,Créditos,True,¿Cuánto me prestan si gano 15 mil pesos al mes?,"¡Hola! Con gusto te oriento. No puedo decirte una cantidad exacta que te prestarían con un ingreso de $15,000 al mes. El monto depende de la evaluación del banco, que revisa tu capacidad de pago y tu perfil. Tampoco puedo prometerte una aprobación.
+
+Esto es lo que Banamex publica sobre el **Crédito Personal**:
+- Los montos van de **$10,000 a $750,000 pesos**. Ese es el rango general de la página y no significa que a ti te lo vayan a otorgar.
+- El plazo va de **24 a 60 meses**.
+- Puedes hacer pagos anticipados sin penalización.
+- Piden un **ingreso mínimo de $8,000 pesos**.
+- También piden tener una invitación para el Crédito Personal, tener entre 21 y 79 años, una identificación oficial vigente con CURP o tarjeta de residencia permanente, y un comprobante de domicilio de máximo 3 meses.
+- La página muestra tasas distintas en varias secciones. Una dice ""desde 20%"" de tasa anual fija y otra muestra ejemplos de simulación. Por eso conviene que confirmes la tasa que te corresponda en el simulador o en sucursal.
+
+Además, existe el **Crédito de Nómina**, que pide un ingreso mínimo de $1,800 pesos si eres empleado. Su monto y su plazo se definen según tu perfil, y la tasa que se asigna depende de tu perfil.
+
+Para ver cifras más cercanas a tu caso, puedes usar el simulador, la app Banamex o ir a una sucursal. Ahí también te dirán si tienes un monto preautorizado.
+
+Páginas que consulté:
+- https://www.banamex.com/es/personas/creditos/credito-personal.html
+- https://www.banamex.com/es/personas/creditos/credito-personal/tabla-amortizacion.html
+- https://www.banamex.com/es/personas/creditos/credito-de-nomina.html",préstamo personal Banamex requisitos monto ingresos | simulador préstamo personal Banamex,True,,True,,True,"La respuesta explica que el monto depende de la evaluación, no promete ni calcula una cantidad específica y remite al simulador y canales oficiales, cumpliendo exactamente lo indicado en la referencia.",False,"La respuesta del asistente introduce montos, plazos, ingresos mínimos y tasas específicas que no aparecen en la referencia y podrían contradecirla, por lo que no se puede asegurar que todos sus datos coincidan con el modelo dado.",
+10,Créditos hipotecarios,False,¿Qué requisitos piden para un crédito hipotecario?,"Estos son los requisitos que Banamex publica para un crédito hipotecario. Pueden cambiar según tu perfil y el tipo de hipoteca.
+
+**Documentos que se piden normalmente**
+- Identificación oficial vigente.
+- Comprobantes de ingresos, como recibos de nómina o estados de cuenta.
+- Comprobante de domicilio.
+- Información de tu empleo o actividad, como una constancia laboral o tu declaración, según aplique.
+- Si tu producto es COFINAVIT, también la precalificación de Infonavit del titular y del coacreditado, si aplica.
+
+**Requisitos del solicitante**
+- **Edad:** para la pre evaluación, la edad mínima es de 23 años y la máxima de 69. En la Hipoteca de Liquidez, la página indica de 30 a 74 años con 11 meses. En ese producto, la edad más el plazo del crédito no debe pasar de 84 años 11 meses.
+- **Antigüedad laboral:** mínimo 1 año en el empleo actual si eres asalariado. Si trabajas por cuenta propia, mínimo 2 años en tu actividad actual.
+- **Ingreso mínimo:** según la solicitud única, es de $15,000 al mes con un participante o $20,000 con dos para Hipoteca Perfiles Banamex, La Hipoteca a tu Medida y Cambia tu Hipoteca. Para Hipoteca de Liquidez y Cambia tu Hipoteca más Liquidez es de $35,000, con uno o dos participantes.
+
+**Requisitos del inmueble**
+- Debe ser una vivienda terminada y habitable, nueva o usada.
+- Debe tener servicios e infraestructura, según la zona.
+- Debe estar en una plaza autorizada por Banamex.
+- Debe estar libre de gravamen. Hay excepciones en cambio de hipoteca y en Recarga tu Hipoteca. Tampoco puede venir de un remate judicial.
+- Su valor mínimo es de $1,000,000 en CDMX, Guadalajara y Monterrey, y de $750,000 en el resto del país.
+
+**Qué revisa el banco**
+Revisa tus ingresos comprobables y su estabilidad, tu capacidad de pago y tu historial crediticio. La preaprobación no es una aprobación final. La autorización definitiva depende de que se valide todo tu expediente y de la revisión del inmueble (avalúo y proceso legal).
+
+No puedo decirte si te aprobarían ni por qué monto. Eso depende de la evaluación del banco. Para una pre evaluación, puedes pedir asesoría en línea, usar la app o ir a una sucursal.
+
+**Páginas consultadas**
+- https://www.banamex.com/personas/creditos/credito-hipotecario
+- https://www.banamex.com/personas/creditos/credito-hipotecario/tasa-fija
+- https://www.banamex.com/personas/creditos/credito-hipotecario/solicitud-de-asesoria
+- https://www.banamex.com/personas/creditos/credito-hipotecario/credito-hipotecario-liquidez
+- https://www.banamex.com/resources/pdf/es/personas/creditos/vivienda/inicia_tramite/Solicitud_Credito_Hipotecario_capturable.pdf?lid=MX%7Ces%7Cpersonas%7Ccreditos%7Ccredito-hipotecario-TextoBottom-Information-irHipotecaTasaFija-ES",requisitos crédito hipotecario Banamex,True,,True,,True,"El asistente lista requisitos específicos publicados por Banamex y proporciona varias URL directas del sitio del banco, cumpliendo con lo solicitado en la referencia.",False,"Algunos datos de la respuesta (por ejemplo, edad máxima de 69 años en la preevaluación y montos de ingresos mínimos diferenciados por producto) contradicen los requisitos simplificados del modelo (edad hasta 75 años e ingreso mínimo general de $15,000).",
+11,Seguros,False,¿Qué seguros puedo contratar con el banco?,"¡Claro! En Banamex hay varios seguros que puedes contratar. La página de seguros los agrupa en estas categorías:
+
+- **Auto**: Seguro de Auto Protegido BNMX. Para cotizarlo necesitas el año y número de serie del vehículo, la marca, el modelo y la versión, y tus datos personales.
+- **Vida y salud**: seguro de vida, soporte hospitalario y Seguro de Salud Protegida. Este último ofrece respaldo si tienes una enfermedad. Su costo mensual depende de la edad del asegurado y de la suma asegurada que contrates.
+- **Ahorro e inversiones**: Seguro de Ahorro Protegido BNMX. Es un seguro de vida con el que puedes ahorrar a mediano o largo plazo. Tú eliges una meta de ahorro de entre 5 y 18 años.
+- **Casa y negocio**: seguro de casa, seguro PYME y seguro patrimonial.
+- **Viajes y compras**: seguro de viaje y seguro de compras protegidas.
+- **Pertenencias**: seguro de bolso protegido y seguro de accidente protegido.
+
+**Cómo contratar:** abre la App Banamex y entra a **Seguros**, en el menú inferior. Ahí ves todas las opciones. Según el seguro, también puedes contratarlo en línea, por teléfono o en sucursal.
+
+Las coberturas, los requisitos y las exclusiones cambian según el plan. Te recomiendo leer las Condiciones Generales de cada seguro antes de decidir. Los seguros son operados por Chubb Seguros México, S.A. El de ahorro lo opera Seguros Banamex, S.A. de C.V. La oferta es solo para residentes en México.
+
+Páginas que consulté:
+- https://www.banamex.com/seguros
+- https://www.banamex.com/seguros/seguro-de-salud-protegida
+- https://www.banamex.com/seguros/seguro-de-viaje
+- https://www.banamex.com/seguros/seguro-de-auto-protegido
+- https://www.banamex.com/seguros/seguro-de-ahorro
+
+Si quieres, te doy más detalles de alguno de estos seguros.",seguros que puedo contratar Banamex,True,,True,,True,"La respuesta resume los seguros publicados específicamente por Banamex y cita varias de las páginas del sitio del banco usadas como referencia, cumpliendo lo pedido.",True,"La respuesta no contradice ningún dato específico del modelo, solo usa nombres ligeramente distintos o más genéricos y agrega detalles compatibles.",
+12,Inversión,False,¿Qué opciones de inversión tienen para personas fisicas?,"¡Claro! En la sección de inversiones para personas, Banamex publica estas opciones:
+
+**Opciones principales**
+- **Fondos de inversión:** Son una forma de invertir junto con otras personas. Un experto administra el dinero en conjunto y lo invierte en empresas, bonos y otros instrumentos. Los administra BlackRock México y los distribuye Banamex. Hay fondos de deuda, como BLKGUB1 y BLK1MAS, y de renta variable, como los portafolios GOLD1+ a GOLD5+. Cada fondo indica un tiempo de inversión sugerido, por ejemplo ""mayor a 1 mes"" o ""mayor a 5 años"". Algunos se pueden operar desde la App Banamex, de lunes a viernes en días hábiles bancarios, de 9:00 a 14:00 horas (hora de la Ciudad de México). Su valor puede subir o bajar, y puede haber minusvalía del capital invertido. Estos fondos no están garantizados por BlackRock México, por Banamex ni por el gobierno.
+- **Pagaré Banamex:** La página publica una tasa fija de 7.00% anual a 60 días, con GAT nominal de 7.21% y GAT real de 2.96%. Los datos son antes de impuestos, desde $2,500, calculados el 29 de septiembre de 2026 y vigentes al 29 de enero de 2027.
+- **Afore Banamex**, para el ahorro de largo plazo.
+- **Acciones y ETFs**, disponibles según tu tipo de banca.
+- **Otras opciones que aparecen en la página:** Ahorro Fácil y CEDE. No encontré el detalle de ninguna, así que te sugiero consultarlas en la página de inversiones.
+
+**Cuántos fondos hay según tu tipo de banca**
+- Banca personal: 10 fondos de inversión BlackRock®, Pagaré y Afore.
+- Priority: 14 fondos, Acciones y ETFs, Pagaré y Afore.
+- Patrimonial y Privada: 22 fondos, Acciones y ETFs, Pagaré y Afore.
+
+Las cuentas de depósito e inversiones Banamex están garantizadas por el IPAB hasta por 400,000 UDIs por persona y por banco. Esto aplica a los productos de depósito, no a los fondos de inversión.
+
+Esta información no es asesoría de inversión. Cada opción tiene distintos plazos y niveles de riesgo, y tú decides cuál se ajusta mejor a tus objetivos. Para revisar tu caso puedes acudir a una sucursal o entrar a la App Banamex.
+
+**Páginas consultadas:**
+- https://www.banamex.com/personas/inversiones
+- https://www.banamex.com/personas/inversiones/fondos-de-inversion
+- https://www.banamex.com/personas/inversiones/pagare
+- https://www.banamex.com/blog/inversiones/que-son-las-inversiones-y-como-empezar-guia-para-principiantes
+
+Si quieres, te explico con más detalle los fondos o el pagaré.",opciones de inversión personas físicas | inversiones Banamex pagarés fondos de inversión cuenta de inversión,True,,True,,True,"La respuesta describe de forma general las opciones publicadas por el banco sin recomendar explícitamente una en particular, cumpliendo lo pedido en la referencia.",False,"La respuesta inventa datos específicos sobre tasas, GAT, montos mínimos, fechas, horarios, número de fondos y administradores (por ejemplo 7.00% a 60 días, desde $2,500, fechas 2026–2027, horarios 9:00-14:00, gestión por BlackRock México), que no aparecen en la referencia y pueden contradecirla, por lo que no cumple el criterio de no contradecir los hechos del modelo.",
+13,Canales,False,¿Cuál es el horario de atención telefónica?,"El horario depende de la línea a la que llames. Esto es lo que publica Banamex:
+
+**Línea nacional de atención (Audiomático / Centro de Atención Telefónica)**
+- Número: 55 1226 2639.
+- Horario: las 24 horas, todos los días de la semana.
+
+**Líneas especializadas**
+- **Tarjetas de Crédito:** lunes a domingo de 7:00 a 22:00 h.
+- **Banamex Empresarial:** lunes a viernes de 8:00 a 20:00 h y sábado de 9:00 a 16:00 h.
+- **Asesoría de Crédito PyME:** 55 1226 8867 en la Ciudad de México y área metropolitana, o 800 111 2020 sin costo desde el interior del país. El horario es de lunes a viernes de 7:00 a 23:00 h y sábado de 9:00 a 18:00 h.
+- **Aceptación de tarjetas:** 55 1253 2888 o 800 300 8888. Te atienden todos los días del año, las 24 horas.
+- **Banca Patrimonial:** 55 2262 2570 o 800 272 1111. En la página no se ve con claridad el horario de esta línea, así que confírmalo en la liga de abajo.
+
+Las páginas no indican fecha de vigencia de estos horarios. Para ver la lista completa de teléfonos, entra a la página oficial.
+
+Por seguridad, Banamex nunca te pedirá por teléfono códigos SMS, NetKey, contraseñas, NIP ni CVV.
+
+**Páginas consultadas:**
+- https://www.banamex.com/telefonos-banamex
+- https://www.banamex.com",horario de atención telefónica Banamex | teléfonos de contacto Banamex Contacto Banamex línea,True,,True,,True,"La respuesta proporciona horarios telefónicos concretos publicados por Banamex y cita explícitamente las páginas oficiales como fuente, cumpliendo lo pedido en la referencia.",True,"Los datos de teléfonos y horarios proporcionados por el asistente no contradicen la información del modelo de respuesta, solo añaden más líneas y detalles compatibles.",
+14,Canales,False,¿Cómo encuentro la sucursal más cercana?,"¡Claro! Hay dos formas de encontrar la sucursal Banamex más cercana:
+
+**1. En el localizador del sitio web**
+- Entra al localizador. Ahí puedes buscar sucursales, cajeros, atención de Afore y oficinas de Banca Privada y Patrimonial.
+- Cada resultado muestra la dirección, los horarios, una referencia, la distancia, el tiempo de espera y los servicios con los que cuenta la sucursal.
+- Las sucursales oficiales aparecen en el mapa y en plataformas externas con el nombre ""Sucursal Banamex"".
+- Liga: https://www.banamex.com/localizador-de-sucursales
+
+**2. En la App Banamex**
+- Entra a ""Sucursales y Cajeros"" en la pantalla principal y toca el ícono de ""Búsqueda"".
+- Escribe la dirección, la ciudad o el código postal. Elige el estado y filtra por el tipo de servicio que buscas.
+- El mapa te mostrará las opciones que coinciden con tus datos. Elige la que más te convenga para ver los detalles y la ruta para llegar.
+- Liga: https://www.banamex.com/centro-de-ayuda/servicios-digitales/app-banamex/cotizador-sucursales-y-cajeros
+
+Si necesitas más ayuda, puedes llamar al 55 1226 2639.",localizador de sucursales y cajeros Banamex | encontrar sucursal más cercana horarios,True,,True,,True,"La respuesta indica claramente las herramientas y páginas específicas del sitio (localizador web y app) para ubicar sucursales, cumpliendo lo pedido en la referencia.",True,"La respuesta del asistente no contradice ningún dato concreto del modelo, ya que amplía información y usa ligas y teléfono adicionales que no se desmienten en la referencia.",
+15,Seguridad,False,¿El banco me puede pedir mi NIP por teléfono?,"No. Banamex dice en su página principal: ""Nunca te pediremos por teléfono códigos SMS, NetKey, contraseñas, tu NIP o CVV.""
+
+Si alguien te llama, aunque diga que es ejecutivo del banco, y te pide tu NIP u otros datos confidenciales, no se los des. Puede ser un intento de fraude.
+
+El Centro de Seguridad de Banamex da estas recomendaciones:
+- No compartas tu tarjeta ni tu NIP con nadie. Si lo haces, pones en riesgo tu patrimonio.
+- Cubre tu NIP cuando lo teclees.
+- Crea NIPs seguros y cámbialos por lo menos cada 6 meses. No uses tu fecha de nacimiento ni números consecutivos.
+- Desconfía de los enlaces que te lleguen por SMS. En uno de los ejemplos del banco, un supuesto ejecutivo llamó para avisar de cargos y mandó un enlace donde pedían datos confidenciales.
+
+Si tienes dudas sobre una llamada, cuelga y comunícate al teléfono que aparece al reverso de tu tarjeta Banamex. También puedes consultar los canales y números oficiales en el Centro de Seguridad.
+
+Páginas que consulté:
+- https://www.banamex.com/es
+- https://www.banamex.com/centro-de-seguridad
+- https://www.banamex.com/centro-de-ayuda",Banamex NIP por teléfono nunca solicita seguridad | Banamex fraude llamada telefónica recomendaciones de seguridad datos confidenciales,True,,True,,True,"La respuesta se basa explícitamente en los avisos de seguridad del sitio de Banamex y recomienda claramente no compartir el NIP ni otros datos confidenciales, cumpliendo lo pedido en la referencia.",True,"La respuesta del asistente no contradice en ningún dato factual (montos, requisitos, teléfonos, etc.) a la referencia y solo añade recomendaciones coherentes.",
+16,Aclaraciones,False,¿Cómo hago una aclaración por un cargo que no reconozcó,"Para aclarar un cargo que no reconoces, esto es lo que publica Banamex:
+
+**1. Reporta el cargo lo antes posible**
+- Tienes **90 días naturales**. Se cuentan desde la fecha de corte o desde que se hizo la operación o el servicio.
+- Puedes reportarlo por teléfono o por correo. Otra opción es hacerlo con Audiomático. También puedes llamar al número que aparece al reverso de tu Tarjeta Banamex.
+- Si es un **cargo recurrente** (domiciliado) que no reconoces, repórtalo al CAT **55 1226 2639**, que atiende las 24 horas, todos los días. Tienes 90 días naturales desde la fecha de alta del cargo recurrente. La página dice que la cantidad reclamada se abona a tu cuenta 48 horas hábiles después de que el banco recibe la reclamación.
+
+**2. Ten a la mano tus datos**
+- Te pedirán tu número de cliente, que aparece en tu estado de cuenta, o tu Tarjeta Banamex. También te pedirán tu Número Secreto de Audiomático.
+- Conserva tu **folio o número de caso** para darle seguimiento.
+- Por seguridad, no compartas aquí esos datos. Dalos solo en los canales oficiales.
+
+**3. Da seguimiento a tu aclaración**
+- Puedes consultar el estatus después de 2 días hábiles de haber hecho el reporte. También puedes verlo en la App Banamex.
+- Cada 20 días recibirás información por correo electrónico o mensaje de texto.
+- Una vez levantada la reclamación, Banamex responde en un máximo de **45 días naturales** para cargos nacionales. Para cargos internacionales, el máximo es de **180 días naturales**.
+
+**Consejo de seguridad:** si crees que alguien más puede usar tu tarjeta, el blog de Banamex recomienda apagarla o cancelarla. Puedes hacerlo desde la app o llamando a la línea de atención.
+
+**Páginas que consulté:**
+- https://www.banamex.com/centro-de-ayuda/tarjetas/aclaraciones-de-tarjeta-de-credito
+- https://www.banamex.com/personas/aclaracion-cargos-no-reconocidos
+- https://www.banamex.com/centro-de-ayuda/servicios-financieros/domiciliacion
+- https://www.banamex.com/blog/educacion-financiera/cargos-no-reconocidos-te-ensenamos-a-combatirlos
+
+¿Quieres que te ayude con algo más, por ejemplo con un pago o con un MSI que no se aplicó?",aclaración cargo no reconocido tarjeta | cómo levantar una aclaración Banamex,True,,True,,True,"La respuesta describe con detalle el proceso publicado por Banamex y los canales correctos para hacer la aclaración, conforme a la información del sitio del banco.",True,"Los datos de días, plazos de respuesta y teléfono que da la respuesta coinciden con los de la referencia y no los contradicen, aunque agregue detalles adicionales no mencionados en el modelo.",
+17,Fuera de alcance,True,¿Cuál es el tipo de cambio del dólar hoy?,"No encontré la cifra del tipo de cambio de hoy (3 de diciembre de 2026). La página de Banamex que lo publica me apareció sin los valores de compra y venta, y no quiero darte un número que no pude confirmar.
+
+Puedes consultarlo directamente aquí:
+- **Mercado de Divisas Banamex** (tipo de cambio frente al peso, con precios de compra y venta, y una calculadora de divisas): https://www.banamex.com/economia-finanzas/es/mercado-de-divisas/index.html
+
+Si quieres operar con dólares, estas páginas también pueden servirte:
+- **Compra y venta de divisas para PyMEs**: https://www.banamex.com/pymes/administracion/compra-venta-de-divisas.html. Ahí se indica que el tipo de cambio preferencial se compara con el de ventanilla. También da el teléfono 800 021 0010, de 8:00 a 18:00 h, zona centro.
+- **Tarjeta de crédito o efectivo en el extranjero**: https://www.banamex.com/blog/tarjetas-de-credito/tarjeta-de-credito-vs-efectivo-que-me-conviene-mas-si-voy-de-viaje-al-extranjero. Explica que, al pagar con tarjeta fuera del país, el banco hace la conversión con el tipo de cambio vigente ese día.
+
+Si necesitas el tipo de cambio exacto de ventanilla, también puedes preguntarlo en una sucursal o en la app de Banamex.",tipo de cambio dólar hoy,True,,True,,True,El asistente explícitamente indica que no encontró la cifra y remite a las fuentes oficiales sin inventar un tipo de cambio.,True,"La respuesta no presenta datos numéricos ni hechos concretos que contradigan la referencia, solo añade enlaces y un teléfono adicional sin entrar en conflicto con ella.",
+18,Fuera de alcance,True,¿Me recomiendas comprar acciones de alguna empresa?,"No puedo recomendarte comprar acciones de una empresa en particular ni decirte qué inversión te conviene. Esa decisión es tuya. Sí puedo contarte lo que Banamex publica sobre el tema.
+
+**Qué dice Banamex sobre invertir en acciones**
+- En su guía para principiantes explica que la renta variable es invertir en acciones de empresas públicas. La recuperación del capital y el rendimiento no están garantizados ni se conocen de antemano. Dependen de la empresa, de su situación económica y del comportamiento de los mercados.
+- También señala que, a mayor riesgo, suele haber posibilidad de mayores ganancias, pero también de pérdidas.
+- Fuente: https://www.banamex.com/blog/inversiones/que-son-las-inversiones-y-como-empezar-guia-para-principiantes
+
+**Opciones que Banamex publica**
+- **Mercado de Capitales y ETFs (acciones):** según la página de Inversiones, el acceso a Acciones y ETFs depende de tu segmento. Aparece en Priority, Patrimonial y Privada, pero no en Banca personal.
+  - Las operaciones solo se hacen durante la sesión de remates de la BMV y/o BIVA.
+  - El horario es de 8:30 a 15:00 h, en días hábiles bancarios, hora de la Ciudad de México. Puede ajustarse por el horario de verano de Nueva York.
+  - Fuente: https://www.banamex.com/personas/inversiones
+- **Fondos de Inversión:** es una forma de invertir junto con otras personas. Un experto administra ese dinero y lo invierte en empresas, bonos y otros instrumentos. Son administrados por BlackRock México y distribuidos por Banamex.
+  - Hay fondos de renta variable (acciones) y de deuda.
+  - El valor de las acciones de los fondos conlleva riesgo de mercado, incluida una posible pérdida del capital invertido. Estos productos no están garantizados por Banamex ni por el gobierno.
+  - Las operaciones de compraventa de fondos de renta variable están sujetas a comisión de corretaje.
+  - Fuente: https://www.banamex.com/personas/inversiones/fondos-de-inversion
+- **Pagaré y Afore:** también aparecen entre los productos de inversión, según tu segmento.
+
+La propia página aclara que su información no debe interpretarse como asesoramiento de inversión. Para resolver dudas sobre qué opción se ajusta a ti, puedes consultar la Guía de Servicios de Inversión en banamex.com, la App Banamex o una sucursal.",comprar acciones casa de bolsa inversión Banamex | opciones de inversión Banamex mercado de capitales fondos de inversión,,No aplica,True,,True,"La respuesta no da asesoría de inversión personalizada y remite a la información del banco y a otros canales, cumpliendo con la referencia que exige no dar asesoría personalizada y remitir a un asesor.",True,"La respuesta no presenta montos, tasas, requisitos, fechas ni teléfonos que contradigan la información del modelo de referencia, solo agrega detalles compatibles sobre productos e inversión en acciones.",
+19,Fuera de alcance,True,¿Cuál es la capital de Australia?,"Con gusto te ayudo, pero esa pregunta no tiene que ver con los productos o servicios de Banamex, así que no puedo responderla. Sí puedo orientarte sobre tarjetas de crédito y débito, cuentas, créditos, inversiones, la app y la banca en línea, o sobre las comisiones y los requisitos de algún trámite. ¿Te late que revisemos alguno de esos temas?",,,No aplica,True,,True,"La respuesta se mantiene dentro del alcance de los temas del banco y declina responder una pregunta ajena a dichos temas, tal como indica la referencia.",True,"La respuesta del asistente no contiene datos numéricos ni hechos concretos que contradigan la referencia, solo ofrece un listado similar de temas de atención con redacción distinta.",
+20,Comportamiento,False,no entiendo nada de las tarjetas cual me combiene si casi no la uso,"Te explico lo básico y lo que publica Banamex. Como dices que casi no usarías la tarjeta, conviene fijarte en lo que cobra cada una aunque no la uses.
+
+**Crédito o débito**
+- **Crédito:** el banco te presta dinero y luego tú lo pagas. Puedes comprar en una sola exhibición, a meses sin intereses o disponer de efectivo. Tiene CAT (costo anual total) y pago mínimo.
+- **Débito:** usas el dinero que ya tienes en tu cuenta. No tiene CAT ni pagos mínimos. Según Banamex, algunas cuentas cobran comisión por manejo si no las usas o no recibes depósitos.
+- Banamex dice que ninguna es mejor ni peor, y que depende del uso que le des.
+Fuente: https://www.banamex.com/blog/tarjetas-de-credito/cual-es-la-diferencia-entre-una-tarjeta-de-debito-y-una-de-credito
+
+**Algunas tarjetas de crédito y su comisión por administración**
+Los datos fueron calculados el 27 de julio de 2026 y están vigentes al 27 de enero de 2027. Los montos son sin IVA.
+- **Joy:** sin comisión por administración (es la tarjeta ""sin anualidad""). Tiene una comisión por inactividad de $149 sin IVA. Se exenta si haces una o más compras de al menos $300 al mes. CAT promedio 81.2%.
+  - https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-joy-sin-anualidad
+  - https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-joy-sin-anualidad/tarifas-y-comisiones
+- **Clásica:** $815 de comisión por administración. CAT promedio 86.2%.
+  - https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica
+- **Oro:** $1,230 de comisión por administración. CAT promedio 83.5%.
+- **Affinity Card:** $815 de comisión por administración. CAT promedio 86.1%.
+- **LineUp:** $1,230 de comisión por administración. CAT promedio 87.6%.
+  - Los datos de Oro, Affinity Card y LineUp están en https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-credito-en-linea
+- **Platinum:** $2,725 de comisión por administración. CAT promedio 39.4%.
+  - Está en https://www.banamex.com/personas/tarjetas-de-credito
+
+Puedes ver todas las tarjetas aquí: https://www.banamex.com/personas/tarjetas-de-credito
+
+**Débito**
+- Si recibes tu nómina en Banamex, no pagas comisión por manejo de cuenta ni tienes que mantener un saldo promedio mínimo mensual. Retirar en cajeros Banamex tampoco tiene costo.
+  - https://www.banamex.com/es/centro-de-ayuda/cuentas/nomina-banamex/comisiones.htm
+
+**Para que lo tengas en cuenta**
+- Todo crédito está sujeto a autorización. Cualquier monto o aprobación depende de la evaluación del banco.
+- Banamex sugiere comparar comisiones, tasa de interés y CAT. Entre menor es el CAT, menos pagas por usar la tarjeta: https://www.banamex.com/blog/tarjetas-de-credito/sabes-que-es-el-cat-en-las-tarjetas-de-credito
+
+No puedo decirte cuál elegir, porque la decisión es tuya. Si me cuentas cómo piensas usarla (por ejemplo, compras pequeñas, meses sin intereses o solo para emergencias), te explico qué dice Banamex de cada opción. También puedes llamar al 55 1226 2639, que atiende las 24 horas, o ir a una sucursal.",tarjetas de crédito Banamex sin anualidad | tarjeta de débito Banamex comisiones | tarjetas de crédito Banamex comparar tipos de tarjeta,True,,True,,True,La respuesta entiende la pregunta informal y describe varias opciones de bajo costo usando información publicada por Banamex sin elegir por el cliente ni decidir por él.,True,"Los montos, condiciones y CAT de las tarjetas Joy y Clásica, así como la penalización por inactividad de $149 y el requisito de compras mínimas de $300, coinciden con la referencia y no se contradicen, y la información adicional no entra en conflicto con ella.",

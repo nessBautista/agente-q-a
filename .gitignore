@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+Derived/
+ios/Sources/LocalConfig.swift
+.env
+backend/corpus/raw/
+node_modules/
+backend/web_dist/
+.langgraph_api/

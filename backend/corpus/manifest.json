@@ -1,0 +1,371 @@
+{
+  "https://www.banamex.com/es/centro-de-ayuda/tarjetas/requisitos-para-tarjetas-de-credito.htm": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/centro-de-ayuda/tarjetas/requisitos-para-tarjetas-de-credito",
+    "downloaded_at": "2026-12-03T00:53:38+00:00",
+    "title": "Requisitos para solicitar tu tarjeta de crédito | Banamex",
+    "file": "pages/es-centro-de-ayuda-tarjetas-requisitos-para-tarjetas-de-credito.md",
+    "characters": 2735
+  },
+  "https://www.banamex.com/personas/tarjetas-de-credito": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito",
+    "downloaded_at": "2026-12-03T00:53:42+00:00",
+    "title": "Tarjetas de credito",
+    "file": "pages/personas-tarjetas-de-credito.md",
+    "characters": 20688
+  },
+  "https://www.banamex.com/es/personas/tarjetas-credito/tarjeta-de-credito-sin-anualidad-joy/tarifas-comisiones.html": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-joy-sin-anualidad/tarifas-y-comisiones",
+    "downloaded_at": "2026-12-03T00:53:46+00:00",
+    "title": "Costos y comisiones tarjeta sin anualidad Joy | Banamex",
+    "file": "pages/es-personas-tarjetas-credito-tarjeta-de-credito-sin-anualidad-joy-tarifas-comisiones.md",
+    "characters": 4685
+  },
+  "https://www.banamex.com/es/personas/tarjetas-credito/tarjeta-clasica/tarifas-comisiones.html": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica/tarifas-y-comisiones",
+    "downloaded_at": "2026-12-03T00:53:51+00:00",
+    "title": "Costos y comisiones tarjeta de crédito Clásica | Banamex",
+    "file": "pages/es-personas-tarjetas-credito-tarjeta-clasica-tarifas-comisiones.md",
+    "characters": 5853
+  },
+  "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-joy-sin-anualidad": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-joy-sin-anualidad",
+    "downloaded_at": "2026-12-03T00:53:55+00:00",
+    "title": "Tarjeta de crédito sin anualidad Joy | Banamex",
+    "file": "pages/personas-tarjetas-de-credito-tarjeta-joy-sin-anualidad.md",
+    "characters": 12827
+  },
+  "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica",
+    "downloaded_at": "2026-12-03T00:53:59+00:00",
+    "title": "Tarjeta de crédito Clásica | Banamex",
+    "file": "pages/personas-tarjetas-de-credito-tarjeta-clasica.md",
+    "characters": 10939
+  },
+  "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-oro": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-oro",
+    "downloaded_at": "2026-12-03T00:54:02+00:00",
+    "title": "La tarjeta de crédito Oro te da grandes beneficios | Banamex",
+    "file": "pages/personas-tarjetas-de-credito-tarjeta-oro.md",
+    "characters": 12786
+  },
+  "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-platinum": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-platinum",
+    "downloaded_at": "2026-12-03T00:54:06+00:00",
+    "title": "Tarjeta de crédito Platinum | Banamex",
+    "file": "pages/personas-tarjetas-de-credito-tarjeta-platinum.md",
+    "characters": 13492
+  },
+  "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-credito-en-linea": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-credito-en-linea",
+    "downloaded_at": "2026-12-03T00:54:10+00:00",
+    "title": "Solicita tu Tarjeta de Crédito en línea | Banamex",
+    "file": "pages/personas-tarjetas-de-credito-tarjeta-credito-en-linea.md",
+    "characters": 9452
+  },
+  "https://www.banamex.com/blog/tarjetas-de-credito/sabes-que-es-el-cat-en-las-tarjetas-de-credito": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/blog/tarjetas-de-credito/sabes-que-es-el-cat-en-las-tarjetas-de-credito",
+    "downloaded_at": "2026-12-03T00:54:14+00:00",
+    "title": "Qué Es el CAT en las Tarjetas de Crédito | Banamex",
+    "file": "pages/blog-tarjetas-de-credito-sabes-que-es-el-cat-en-las-tarjetas-de-credito.md",
+    "characters": 3209
+  },
+  "https://www.banamex.com/blog/tarjetas-de-credito/que-es-la-anualidad-de-una-tarjeta-de-credito": {
+    "section": "Tarjetas de crédito",
+    "status": 200,
+    "final_url": "https://www.banamex.com/blog/tarjetas-de-credito/que-es-la-anualidad-de-una-tarjeta-de-credito",
+    "downloaded_at": "2026-12-03T00:54:18+00:00",
+    "title": "Qué Es La Anualidad de una Tarjeta de Crédito | Banamex",
+    "file": "pages/blog-tarjetas-de-credito-que-es-la-anualidad-de-una-tarjeta-de-credito.md",
+    "characters": 4735
+  },
+  "https://www.banamex.com/personas/cuentas/cuenta-digital-switch/": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/cuentas/cuenta-digital-switch",
+    "downloaded_at": "2026-12-03T00:54:22+00:00",
+    "title": "Cuenta Digital Switch | Banamex",
+    "file": "pages/personas-cuentas-cuenta-digital-switch.md",
+    "characters": 19219
+  },
+  "https://www.banamex.com/es/personas/cuentas/mi-cuenta-debito.html": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/cuentas/micuenta-debito",
+    "downloaded_at": "2026-12-03T00:54:25+00:00",
+    "title": "Cuenta de Débito MiCuenta | Banamex",
+    "file": "pages/es-personas-cuentas-mi-cuenta-debito.md",
+    "characters": 18160
+  },
+  "https://www.banamex.com/personas/cuentas/tarjetas-de-debito": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/cuentas/tarjetas-de-debito",
+    "downloaded_at": "2026-12-03T00:54:29+00:00",
+    "title": "Encuentra la Cuenta de Débito Ideal para Ti | Banamex",
+    "file": "pages/personas-cuentas-tarjetas-de-debito.md",
+    "characters": 14181
+  },
+  "https://www.banamex.com/personas/cuentas/cuenta-priority": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/cuentas/cuenta-priority",
+    "downloaded_at": "2026-12-03T00:54:33+00:00",
+    "title": "Cuenta de Débito Priority | Banamex",
+    "file": "pages/personas-cuentas-cuenta-priority.md",
+    "characters": 24027
+  },
+  "https://www.banamex.com/personas/cuentas/cuenta-base": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/cuentas/cuenta-base",
+    "downloaded_at": "2026-12-03T00:54:37+00:00",
+    "title": "Cuenta Base: La Cuenta para Todo Público | Banamex",
+    "file": "pages/personas-cuentas-cuenta-base.md",
+    "characters": 5546
+  },
+  "https://www.banamex.com/centro-de-ayuda/cuentas/apertura-de-cuentas-en-linea/conocela": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/centro-de-ayuda/cuentas/apertura-de-cuentas-en-linea/conocela",
+    "downloaded_at": "2026-12-03T00:54:41+00:00",
+    "title": "Apertura de cuentas en línea | Banamex",
+    "file": "pages/centro-de-ayuda-cuentas-apertura-de-cuentas-en-linea-conocela.md",
+    "characters": 4572
+  },
+  "https://www.banamex.com/centro-de-ayuda/procesos-sucursales/apertura-de-productos-en-sucursal/requisitos-para-la-apertura": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/centro-de-ayuda/procesos-sucursales/apertura-de-productos-en-sucursal/requisitos-para-la-apertura",
+    "downloaded_at": "2026-12-03T00:54:45+00:00",
+    "title": "Requisitos para la apertura de cuentas y créditos | Banamex",
+    "file": "pages/centro-de-ayuda-procesos-sucursales-apertura-de-productos-en-sucursal-requisitos-para-la-apertura.md",
+    "characters": 3447
+  },
+  "https://www.banamex.com/es/centro-de-ayuda/cuentas/nomina-banamex/comisiones.htm": {
+    "section": "Cuentas",
+    "status": 200,
+    "final_url": "https://www.banamex.com/centro-de-ayuda/cuentas/nomina-banamex/comisiones",
+    "downloaded_at": "2026-12-03T00:54:50+00:00",
+    "title": "Comisiones y operaciones de tu cuenta de débito | Banamex",
+    "file": "pages/es-centro-de-ayuda-cuentas-nomina-banamex-comisiones.md",
+    "characters": 3278
+  },
+  "https://www.banamex.com/es/personas/creditos/credito-personal.html": {
+    "section": "Créditos",
+    "status": 200,
+    "final_url": "https://www.banamex.com/es/personas/creditos/credito-personal.html",
+    "downloaded_at": "2026-12-03T00:54:53+00:00",
+    "title": "Préstamo Personal | Banamex",
+    "file": "pages/es-personas-creditos-credito-personal.md",
+    "characters": 9533
+  },
+  "https://www.banamex.com/es/personas/creditos/credito-de-nomina.html": {
+    "section": "Créditos",
+    "status": 200,
+    "final_url": "https://www.banamex.com/es/personas/creditos/credito-de-nomina.html",
+    "downloaded_at": "2026-12-03T00:54:57+00:00",
+    "title": "Solicita tu Crédito de Nómina y Cumple tus Metas | Banamex",
+    "file": "pages/es-personas-creditos-credito-de-nomina.md",
+    "characters": 12916
+  },
+  "https://www.banamex.com/es/personas/creditos/credito-hipotecario.html": {
+    "section": "Créditos hipotecarios",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/creditos/credito-hipotecario",
+    "downloaded_at": "2026-12-03T00:55:01+00:00",
+    "title": "Contrata tu Crédito Hipotecario | Banamex",
+    "file": "pages/es-personas-creditos-credito-hipotecario.md",
+    "characters": 8066
+  },
+  "https://www.banamex.com/personas/creditos/credito-hipotecario/tasa-fija": {
+    "section": "Créditos hipotecarios",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/creditos/credito-hipotecario/tasa-fija",
+    "downloaded_at": "2026-12-03T00:55:05+00:00",
+    "title": "Crédito Hipotecario con Tasa Fija | Banamex",
+    "file": "pages/personas-creditos-credito-hipotecario-tasa-fija.md",
+    "characters": 9731
+  },
+  "https://www.banamex.com/personas/creditos/credito-hipotecario/credito-hipotecario-liquidez": {
+    "section": "Créditos hipotecarios",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/creditos/credito-hipotecario/credito-hipotecario-liquidez",
+    "downloaded_at": "2026-12-03T00:55:09+00:00",
+    "title": "Hipoteca de Liquidez: Tu Casa Te Ayuda | Banamex",
+    "file": "pages/personas-creditos-credito-hipotecario-credito-hipotecario-liquidez.md",
+    "characters": 8712
+  },
+  "https://www.banamex.com/seguros/index.html": {
+    "section": "Seguros",
+    "status": 200,
+    "final_url": "https://www.banamex.com/seguros",
+    "downloaded_at": "2026-12-03T00:55:13+00:00",
+    "title": "Conoce Todos Nuestros Seguros | Banamex",
+    "file": "pages/seguros-index.md",
+    "characters": 14136
+  },
+  "https://www.banamex.com/seguros/seguro-de-auto-protegido": {
+    "section": "Seguros",
+    "status": 200,
+    "final_url": "https://www.banamex.com/seguros/seguro-de-auto-protegido",
+    "downloaded_at": "2026-12-03T00:55:18+00:00",
+    "title": "Seguro de Auto Protegido | Banamex",
+    "file": "pages/seguros-seguro-de-auto-protegido.md",
+    "characters": 16079
+  },
+  "https://www.banamex.com/seguros/seguro-de-salud-protegida": {
+    "section": "Seguros",
+    "status": 200,
+    "final_url": "https://www.banamex.com/seguros/seguro-de-salud-protegida",
+    "downloaded_at": "2026-12-03T00:55:24+00:00",
+    "title": "Seguro de Salud Protegida BNMX | Banamex",
+    "file": "pages/seguros-seguro-de-salud-protegida.md",
+    "characters": 5664
+  },
+  "https://www.banamex.com/seguros/seguro-de-viaje": {
+    "section": "Seguros",
+    "status": 200,
+    "final_url": "https://www.banamex.com/seguros/seguro-de-viaje",
+    "downloaded_at": "2026-12-03T00:55:29+00:00",
+    "title": "Seguro de Viaje Protegido BNMX | Banamex",
+    "file": "pages/seguros-seguro-de-viaje.md",
+    "characters": 9905
+  },
+  "https://www.banamex.com/seguros/seguro-de-ahorro": {
+    "section": "Seguros",
+    "status": 200,
+    "final_url": "https://www.banamex.com/seguros/seguro-de-ahorro",
+    "downloaded_at": "2026-12-03T00:55:34+00:00",
+    "title": "Seguro Ahorro Protegido | Banamex",
+    "file": "pages/seguros-seguro-de-ahorro.md",
+    "characters": 10108
+  },
+  "https://www.banamex.com/personas/inversiones": {
+    "section": "Inversión",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/inversiones",
+    "downloaded_at": "2026-12-03T00:55:37+00:00",
+    "title": "Inversiones: Productos | Banamex",
+    "file": "pages/personas-inversiones.md",
+    "characters": 11052
+  },
+  "https://www.banamex.com/personas/inversiones/pagare": {
+    "section": "Inversión",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/inversiones/pagare",
+    "downloaded_at": "2026-12-03T00:55:41+00:00",
+    "title": "Pagaré: Haz Crecer Tu Dinero | Banamex",
+    "file": "pages/personas-inversiones-pagare.md",
+    "characters": 5987
+  },
+  "https://www.banamex.com/personas/inversiones/fondos-de-inversion": {
+    "section": "Inversión",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/inversiones/fondos-de-inversion",
+    "downloaded_at": "2026-12-03T00:55:44+00:00",
+    "title": "Fondos de Inversión Sin Preocupaciones | Banamex",
+    "file": "pages/personas-inversiones-fondos-de-inversion.md",
+    "characters": 15597
+  },
+  "https://www.banamex.com/telefonos-banamex": {
+    "section": "Canales",
+    "status": 200,
+    "final_url": "https://www.banamex.com/telefonos-banamex",
+    "downloaded_at": "2026-12-03T00:55:48+00:00",
+    "title": "Teléfonos de Atención al Cliente | Banamex",
+    "file": "pages/telefonos-banamex.md",
+    "characters": 4629
+  },
+  "https://www.banamex.com/es/localizador-sucursales.html": {
+    "section": "Canales",
+    "status": 200,
+    "final_url": "https://www.banamex.com/localizador-de-sucursales",
+    "downloaded_at": "2026-12-03T00:55:51+00:00",
+    "title": "Localizador de sucursales y cajeros | Banamex",
+    "file": "pages/es-localizador-sucursales.md",
+    "characters": 646
+  },
+  "https://www.banamex.com/centro-de-ayuda": {
+    "section": "Canales",
+    "status": 200,
+    "final_url": "https://www.banamex.com/centro-de-ayuda",
+    "downloaded_at": "2026-12-03T00:55:55+00:00",
+    "title": "Resuelve tus dudas en el Centro de Ayuda | Banamex",
+    "file": "pages/centro-de-ayuda.md",
+    "characters": 2084
+  },
+  "https://www.banamex.com/centro-de-seguridad/": {
+    "section": "Seguridad",
+    "status": 200,
+    "final_url": "https://www.banamex.com/centro-de-seguridad",
+    "downloaded_at": "2026-12-03T00:55:59+00:00",
+    "title": "Tips de Seguridad para Proteger tus Tarjetas | Banamex",
+    "file": "pages/centro-de-seguridad.md",
+    "characters": 10964
+  },
+  "https://www.banamex.com/sitios/aclaraciones-cargos-tarjetas/consulta-estatus.html": {
+    "section": "Aclaraciones",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/aclaracion-cargos-no-reconocidos/consulta-estatus",
+    "downloaded_at": "2026-12-03T00:56:04+00:00",
+    "title": "Consulta el Estatus de Cargos No Reconocidos | Banamex",
+    "file": "pages/sitios-aclaraciones-cargos-tarjetas-consulta-estatus.md",
+    "characters": 854
+  },
+  "https://www.banamex.com/personas/aclaracion-cargos-no-reconocidos": {
+    "section": "Aclaraciones",
+    "status": 200,
+    "final_url": "https://www.banamex.com/personas/aclaracion-cargos-no-reconocidos",
+    "downloaded_at": "2026-12-03T00:56:08+00:00",
+    "title": "Cargos no reconocidos y aclaraciones de tarjetas | Banamex",
+    "file": "pages/personas-aclaracion-cargos-no-reconocidos.md",
+    "characters": 7888
+  },
+  "https://www.banamex.com/centro-de-ayuda/tarjetas/aclaraciones-de-tarjeta-de-credito": {
+    "section": "Aclaraciones",
+    "status": 200,
+    "final_url": "https://www.banamex.com/centro-de-ayuda/tarjetas/aclaraciones-de-tarjeta-de-credito",
+    "downloaded_at": "2026-12-03T00:56:13+00:00",
+    "title": "Aclaraciones de cargos no reconocidos | Banamex",
+    "file": "pages/centro-de-ayuda-tarjetas-aclaraciones-de-tarjeta-de-credito.md",
+    "characters": 5288
+  },
+  "https://www.banamex.com": {
+    "section": "General",
+    "status": 200,
+    "final_url": "https://www.banamex.com",
+    "downloaded_at": "2026-12-03T00:56:17+00:00",
+    "title": "Banco Nacional de México: Tarjetas, Seguros y Más | Banamex",
+    "file": "pages/inicio.md",
+    "characters": 8996
+  },
+  "https://www.banamex.com/economia-finanzas/es/mercado-de-divisas/index.html": {
+    "section": "General",
+    "status": 200,
+    "final_url": "https://www.banamex.com/economia-finanzas/es/mercado-de-divisas/index.html",
+    "downloaded_at": "2026-12-03T00:56:20+00:00",
+    "title": "Tipo de Cambio: Dólar, Divisas y Mercados | Banamex",
+    "file": "pages/economia-finanzas-es-mercado-de-divisas-index.md",
+    "characters": 2360
+  }
+}

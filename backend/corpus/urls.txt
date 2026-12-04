@@ -1,0 +1,63 @@
+# The pages collected from banamex.com, grouped by section.
+# One URL per line. A line that starts with "## " names the section that follows.
+
+## Tarjetas de crédito
+https://www.banamex.com/es/centro-de-ayuda/tarjetas/requisitos-para-tarjetas-de-credito.htm
+https://www.banamex.com/personas/tarjetas-de-credito
+https://www.banamex.com/es/personas/tarjetas-credito/tarjeta-de-credito-sin-anualidad-joy/tarifas-comisiones.html
+https://www.banamex.com/es/personas/tarjetas-credito/tarjeta-clasica/tarifas-comisiones.html
+https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-joy-sin-anualidad
+https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-clasica
+https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-oro
+https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-platinum
+https://www.banamex.com/personas/tarjetas-de-credito/tarjeta-credito-en-linea
+https://www.banamex.com/blog/tarjetas-de-credito/sabes-que-es-el-cat-en-las-tarjetas-de-credito
+https://www.banamex.com/blog/tarjetas-de-credito/que-es-la-anualidad-de-una-tarjeta-de-credito
+
+## Cuentas
+https://www.banamex.com/personas/cuentas/cuenta-digital-switch/
+https://www.banamex.com/es/personas/cuentas/mi-cuenta-debito.html
+https://www.banamex.com/personas/cuentas/tarjetas-de-debito
+https://www.banamex.com/personas/cuentas/cuenta-priority
+https://www.banamex.com/personas/cuentas/cuenta-base
+https://www.banamex.com/centro-de-ayuda/cuentas/apertura-de-cuentas-en-linea/conocela
+https://www.banamex.com/centro-de-ayuda/procesos-sucursales/apertura-de-productos-en-sucursal/requisitos-para-la-apertura
+https://www.banamex.com/es/centro-de-ayuda/cuentas/nomina-banamex/comisiones.htm
+
+## Créditos
+https://www.banamex.com/es/personas/creditos/credito-personal.html
+https://www.banamex.com/es/personas/creditos/credito-de-nomina.html
+
+## Créditos hipotecarios
+https://www.banamex.com/es/personas/creditos/credito-hipotecario.html
+https://www.banamex.com/personas/creditos/credito-hipotecario/tasa-fija
+https://www.banamex.com/personas/creditos/credito-hipotecario/credito-hipotecario-liquidez
+
+## Seguros
+https://www.banamex.com/seguros/index.html
+https://www.banamex.com/seguros/seguro-de-auto-protegido
+https://www.banamex.com/seguros/seguro-de-salud-protegida
+https://www.banamex.com/seguros/seguro-de-viaje
+https://www.banamex.com/seguros/seguro-de-ahorro
+
+## Inversión
+https://www.banamex.com/personas/inversiones
+https://www.banamex.com/personas/inversiones/pagare
+https://www.banamex.com/personas/inversiones/fondos-de-inversion
+
+## Canales
+https://www.banamex.com/telefonos-banamex
+https://www.banamex.com/es/localizador-sucursales.html
+https://www.banamex.com/centro-de-ayuda
+
+## Seguridad
+https://www.banamex.com/centro-de-seguridad/
+
+## Aclaraciones
+https://www.banamex.com/sitios/aclaraciones-cargos-tarjetas/consulta-estatus.html
+https://www.banamex.com/personas/aclaracion-cargos-no-reconocidos
+https://www.banamex.com/centro-de-ayuda/tarjetas/aclaraciones-de-tarjeta-de-credito
+
+## General
+https://www.banamex.com
+https://www.banamex.com/economia-finanzas/es/mercado-de-divisas/index.html
