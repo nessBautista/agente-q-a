@@ -24,3 +24,6 @@ It needs an `.env` file with `OPENROUTER_API_KEY`.
 
 Rules for changing this code are in `docs/rules.md`. Coding agents start at
 `AGENTS.md`.
+test
+test
+test
